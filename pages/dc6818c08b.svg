@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" font-family="sans-serif">
+<title>胡恩德〈事略〉26條的六類標記：1933年前後的比較 The 26 chronology entries coded six ways, before vs after 1933</title>
+<rect width="860" height="330" fill="white"/>
+<text x="20" y="22" font-size="14" font-weight="bold">依 × 排序 ordered by x expected</text>
+<text x="20" y="59" font-size="12">I 內在生命 inner life</text>
+<rect x="180" y="46" width="189.1" height="18" fill="#1f5fbf"/>
+<line x1="260" y1="42" x2="260" y2="68" stroke="#888" stroke-dasharray="3,3"/>
+<text x="374.1" y="60" font-size="12" fill="#1f5fbf">×2.36 (4/0)</text>
+<text x="180" y="80" font-size="11" fill="#c0392b">p = 0.022 (Fisher) · G² 7.90</text>
+<text x="20" y="103" font-size="12">E 教育與健康 education + health</text>
+<rect x="180" y="90" width="189.1" height="18" fill="#1f5fbf"/>
+<line x1="260" y1="86" x2="260" y2="112" stroke="#888" stroke-dasharray="3,3"/>
+<text x="374.1" y="104" font-size="12" fill="#1f5fbf">×2.36 (2/0)</text>
+<text x="180" y="124" font-size="11" fill="#777">p = 0.169 (Fisher) · G² 3.67</text>
+<text x="20" y="147" font-size="12">H 聚會與查經班 hall + class</text>
+<rect x="180" y="134" width="141.8" height="18" fill="#1f5fbf"/>
+<line x1="260" y1="130" x2="260" y2="156" stroke="#888" stroke-dasharray="3,3"/>
+<text x="326.8" y="148" font-size="12" fill="#1f5fbf">×1.77 (3/1)</text>
+<text x="180" y="168" font-size="11" fill="#777">p = 0.279 (Fisher) · G² 2.09</text>
+<text x="20" y="191" font-size="12">M 對外事工 ministry outside</text>
+<rect x="180" y="178" width="42.0" height="18" fill="#1f5fbf"/>
+<line x1="260" y1="174" x2="260" y2="200" stroke="#888" stroke-dasharray="3,3"/>
+<text x="227.0" y="192" font-size="12" fill="#1f5fbf">×0.53 (2/7)</text>
+<text x="180" y="212" font-size="11" fill="#777">p = 0.217 (Fisher) · G² 2.38</text>
+<text x="20" y="235" font-size="12">F 家庭 family</text>
+<rect x="180" y="222" width="42.0" height="18" fill="#1f5fbf"/>
+<line x1="260" y1="218" x2="260" y2="244" stroke="#888" stroke-dasharray="3,3"/>
+<text x="227.0" y="236" font-size="12" fill="#1f5fbf">×0.53 (2/7)</text>
+<text x="180" y="256" font-size="11" fill="#777">p = 0.217 (Fisher) · G² 2.38</text>
+<text x="20" y="279" font-size="12">P 公共事件 public events</text>
+<rect x="180" y="266" width="0.0" height="18" fill="#1f5fbf"/>
+<line x1="260" y1="262" x2="260" y2="288" stroke="#888" stroke-dasharray="3,3"/>
+<text x="185.0" y="280" font-size="12" fill="#1f5fbf">×0.00 (0/3)</text>
+<text x="180" y="300" font-size="11" fill="#777">p = 0.238 (Fisher) · G² 3.58</text>
+<text x="450" y="22" font-size="14" font-weight="bold">依 p 排序 ordered by Fisher p</text>
+<text x="450" y="59" font-size="12">I 內在生命 inner life</text>
+<rect x="610" y="46" width="189.1" height="18" fill="#1f5fbf"/>
+<line x1="690" y1="42" x2="690" y2="68" stroke="#888" stroke-dasharray="3,3"/>
+<text x="804.1" y="60" font-size="12" fill="#1f5fbf">×2.36 (4/0)</text>
+<text x="610" y="80" font-size="11" fill="#c0392b">p = 0.022 (Fisher) · G² 7.90</text>
+<text x="450" y="103" font-size="12">E 教育與健康 education + health</text>
+<rect x="610" y="90" width="189.1" height="18" fill="#1f5fbf"/>
+<line x1="690" y1="86" x2="690" y2="112" stroke="#888" stroke-dasharray="3,3"/>
+<text x="804.1" y="104" font-size="12" fill="#1f5fbf">×2.36 (2/0)</text>
+<text x="610" y="124" font-size="11" fill="#777">p = 0.169 (Fisher) · G² 3.67</text>
+<text x="450" y="147" font-size="12">M 對外事工 ministry outside</text>
+<rect x="610" y="134" width="42.0" height="18" fill="#1f5fbf"/>
+<line x1="690" y1="130" x2="690" y2="156" stroke="#888" stroke-dasharray="3,3"/>
+<text x="657.0" y="148" font-size="12" fill="#1f5fbf">×0.53 (2/7)</text>
+<text x="610" y="168" font-size="11" fill="#777">p = 0.217 (Fisher) · G² 2.38</text>
+<text x="450" y="191" font-size="12">F 家庭 family</text>
+<rect x="610" y="178" width="42.0" height="18" fill="#1f5fbf"/>
+<line x1="690" y1="174" x2="690" y2="200" stroke="#888" stroke-dasharray="3,3"/>
+<text x="657.0" y="192" font-size="12" fill="#1f5fbf">×0.53 (2/7)</text>
+<text x="610" y="212" font-size="11" fill="#777">p = 0.217 (Fisher) · G² 2.38</text>
+<text x="450" y="235" font-size="12">P 公共事件 public events</text>
+<rect x="610" y="222" width="0.0" height="18" fill="#1f5fbf"/>
+<line x1="690" y1="218" x2="690" y2="244" stroke="#888" stroke-dasharray="3,3"/>
+<text x="615.0" y="236" font-size="12" fill="#1f5fbf">×0.00 (0/3)</text>
+<text x="610" y="256" font-size="11" fill="#777">p = 0.238 (Fisher) · G² 3.58</text>
+<text x="450" y="279" font-size="12">H 聚會與查經班 hall + class</text>
+<rect x="610" y="266" width="141.8" height="18" fill="#1f5fbf"/>
+<line x1="690" y1="262" x2="690" y2="288" stroke="#888" stroke-dasharray="3,3"/>
+<text x="756.8" y="280" font-size="12" fill="#1f5fbf">×1.77 (3/1)</text>
+<text x="610" y="300" font-size="11" fill="#777">p = 0.279 (Fisher) · G² 2.09</text>
+<text x="20" y="322" font-size="11" fill="#444">虛線 = ×1（與預期相同）; 藍 = 強度, 紅 = p &lt; 0.05 · dashed = x1 (as expected); blue = strength, red = p &lt; 0.05 · 資料 data: 胡恩德先生事略 (26 entries)</text>
+</svg>
