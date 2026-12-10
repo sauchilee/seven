@@ -1,0 +1,498 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="2946" viewBox="0 0 680 2946" role="img" aria-label="glory 榮耀 — by book">
+<style>
+.t{font:600 15px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#0b0b0b}
+.s{font:12px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#52514e}
+.l{font:13px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#0b0b0b}
+.v{font:12px system-ui,-apple-system,sans-serif;fill:#52514e;font-variant-numeric:tabular-nums}
+.b{fill:#2a78d6}.g{stroke:#e1e0d9;stroke-width:1}.a{stroke:#c3c2b7;stroke-width:1}.bg{fill:#fcfcfb}
+@media (prefers-color-scheme:dark){.t,.l{fill:#f0efec}.s,.v{fill:#c3c2b7}.b{fill:#3987e5}.g{stroke:#2c2c2a}.a{stroke:#383835}.bg{fill:#1a1a19}}
+</style>
+<rect class="bg" x="0" y="0" width="680" height="2946" rx="8"/>
+<text class="t" x="14" y="26">glory 榮耀 — by book</text>
+<text class="s" x="14" y="62">Hebrew glory כָּבוֹד: rate per 10,000 words, books where it stands (OT)</text>
+<line class="a" x1="190" y1="72" x2="190" y2="882"/>
+<text class="l" x="182" y="91.5" text-anchor="end">Gen</text>
+<rect x="190" y="74" width="10.3" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="206.3" y="84.0">1.0 (3) · 0.2×</text>
+<rect x="190" y="88.0" width="63.3" height="12.0" rx="2" fill="#ee8579" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="259.3" y="98.0">p = 4.1×10⁻⁴ (below expected)</text>
+<text class="l" x="182" y="121.5" text-anchor="end">Exod</text>
+<rect x="190" y="104" width="46.0" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="242.0" y="114.0">4.6 (11) · 1.0×</text>
+<rect x="190" y="118.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="128.0">p = 1 (below expected)</text>
+<text class="l" x="182" y="151.5" text-anchor="end">Lev</text>
+<rect x="190" y="134" width="11.6" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="207.6" y="144.0">1.2 (2) · 0.2×</text>
+<rect x="190" y="148.0" width="37.6" height="12.0" rx="2" fill="#f7b5ad" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="233.6" y="158.0">p = .010 (below expected)</text>
+<text class="l" x="182" y="181.5" text-anchor="end">Num</text>
+<rect x="190" y="164" width="30.0" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="226.0" y="174.0">3.0 (7) · 0.6×</text>
+<rect x="190" y="178.0" width="13.4" height="12.0" rx="2" fill="#f8dcd8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="209.4" y="188.0">p = .192 (below expected)</text>
+<text class="l" x="182" y="211.5" text-anchor="end">Deut</text>
+<rect x="190" y="194" width="5.0" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="201.0" y="204.0">0.5 (1) · 0.1×</text>
+<rect x="190" y="208.0" width="64.6" height="12.0" rx="2" fill="#ed8276" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="260.6" y="218.0">p = 3.5×10⁻⁴ (below expected)</text>
+<text class="l" x="182" y="241.5" text-anchor="end">Josh</text>
+<rect x="190" y="224" width="6.9" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="202.9" y="234.0">0.7 (1) · 0.1×</text>
+<rect x="190" y="238.0" width="43.5" height="12.0" rx="2" fill="#f5aaa1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="239.5" y="248.0">p = .005 (below expected)</text>
+<text class="l" x="182" y="271.5" text-anchor="end">1 Sam</text>
+<rect x="190" y="254" width="21.0" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="217.0" y="264.0">2.1 (4) · 0.4×</text>
+<rect x="190" y="268.0" width="22.6" height="12.0" rx="2" fill="#f9cec9" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="218.6" y="278.0">p = .061 (below expected)</text>
+<text class="l" x="182" y="301.5" text-anchor="end">1 Kgs</text>
+<rect x="190" y="284" width="10.6" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="206.6" y="294.0">1.1 (2) · 0.2×</text>
+<rect x="190" y="298.0" width="42.6" height="12.0" rx="2" fill="#f5aca3" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="238.6" y="308.0">p = .005 (below expected)</text>
+<text class="l" x="182" y="331.5" text-anchor="end">1 Chr</text>
+<rect x="190" y="314" width="38.4" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="234.4" y="324.0">3.9 (6) · 0.8×</text>
+<rect x="190" y="328.0" width="4.4" height="12.0" rx="2" fill="#f7e9e7" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="200.4" y="338.0">p = .584 (below expected)</text>
+<text class="l" x="182" y="361.5" text-anchor="end">2 Chr</text>
+<rect x="190" y="344" width="55.4" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="251.4" y="354.0">5.6 (11) · 1.2×</text>
+<rect x="190" y="358.0" width="4.4" height="12.0" rx="2" fill="#f7e9e7" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="200.4" y="368.0">p = .584</text>
+<text class="l" x="182" y="391.5" text-anchor="end">Neh</text>
+<rect x="190" y="374" width="12.7" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="208.7" y="384.0">1.3 (1) · 0.3×</text>
+<rect x="190" y="388.0" width="19.2" height="12.0" rx="2" fill="#f8d3cf" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="215.2" y="398.0">p = .094 (below expected)</text>
+<text class="l" x="182" y="421.5" text-anchor="end">Esth</text>
+<rect x="190" y="404" width="43.0" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="239.0" y="414.0">4.3 (2) · 0.9×</text>
+<rect x="190" y="418.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="428.0">p = 1 (below expected)</text>
+<text class="l" x="182" y="451.5" text-anchor="end">Job</text>
+<rect x="190" y="434" width="18.2" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="214.2" y="444.0">1.8 (2) · 0.4×</text>
+<rect x="190" y="448.0" width="17.6" height="12.0" rx="2" fill="#f8d6d1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="213.6" y="458.0">p = .114 (below expected)</text>
+<text class="l" x="182" y="481.5" text-anchor="end">Ps ***</text>
+<rect x="190" y="464" width="199.8" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="395.8" y="474.0">20.1 (51) · 4.3×</text>
+<rect x="190" y="478.0" width="340.0" height="12.0" rx="2" fill="#6e0b10" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="488.0">p = 6.2×10⁻¹⁹</text>
+<text class="l" x="182" y="511.5" text-anchor="end">Prov ***</text>
+<rect x="190" y="494" width="179.5" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="375.5" y="504.0">18.1 (16) · 3.8×</text>
+<rect x="190" y="508.0" width="96.3" height="12.0" rx="2" fill="#d2453c" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="292.3" y="518.0">p = 7.0×10⁻⁶</text>
+<text class="l" x="182" y="541.5" text-anchor="end">Eccl</text>
+<rect x="190" y="524" width="46.9" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="242.9" y="534.0">4.7 (2) · 1.0×</text>
+<rect x="190" y="538.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="548.0">p = 1</text>
+<text class="l" x="182" y="571.5" text-anchor="end">Isa ***</text>
+<rect x="190" y="554" width="164.7" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="360.7" y="564.0">16.6 (38) · 3.5×</text>
+<rect x="190" y="568.0" width="202.4" height="12.0" rx="2" fill="#6e0b10" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="398.4" y="578.0">p = 1.5×10⁻¹¹</text>
+<text class="l" x="182" y="601.5" text-anchor="end">Jer</text>
+<rect x="190" y="584" width="16.7" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="212.7" y="594.0">1.7 (5) · 0.4×</text>
+<rect x="190" y="598.0" width="44.0" height="12.0" rx="2" fill="#f5aaa0" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="240.0" y="608.0">p = .004 (below expected)</text>
+<text class="l" x="182" y="631.5" text-anchor="end">Ezek</text>
+<rect x="190" y="614" width="72.2" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="268.2" y="624.0">7.3 (19) · 1.5×</text>
+<rect x="190" y="628.0" width="22.1" height="12.0" rx="2" fill="#f8cfca" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="218.1" y="638.0">p = .065</text>
+<text class="l" x="182" y="661.5" text-anchor="end">Dan</text>
+<rect x="190" y="644" width="12.3" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="208.3" y="654.0">1.2 (1) · 0.3×</text>
+<rect x="190" y="658.0" width="19.7" height="12.0" rx="2" fill="#f8d3ce" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="215.7" y="668.0">p = .089 (below expected)</text>
+<text class="l" x="182" y="691.5" text-anchor="end">Hos</text>
+<rect x="190" y="674" width="94.8" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="290.8" y="684.0">9.5 (3) · 2.0×</text>
+<rect x="190" y="688.0" width="10.5" height="12.0" rx="2" fill="#f8e0dd" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="206.5" y="698.0">p = .273</text>
+<text class="l" x="182" y="721.5" text-anchor="end">Mic</text>
+<rect x="190" y="704" width="52.5" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="248.5" y="714.0">5.3 (1) · 1.1×</text>
+<rect x="190" y="718.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="728.0">p = 1</text>
+<text class="l" x="182" y="751.5" text-anchor="end">Nah</text>
+<rect x="190" y="734" width="133.2" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="329.2" y="744.0">13.4 (1) · 3.3×</text>
+<rect x="190" y="748.0" width="8.0" height="12.0" rx="2" fill="#f8e3e1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="204.0" y="758.0">p = .371</text>
+<text class="l" x="182" y="781.5" text-anchor="end">Hab **</text>
+<rect x="190" y="764" width="332.3" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="528.3" y="774.0">33.4 (3) · 7.5×</text>
+<rect x="190" y="778.0" width="37.6" height="12.0" rx="2" fill="#f7b5ad" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="233.6" y="788.0">p = .010</text>
+<text class="l" x="182" y="811.5" text-anchor="end">Hag **</text>
+<rect x="190" y="794" width="340.0" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="536.0" y="804.0">34.2 (3) · 7.5×</text>
+<rect x="190" y="808.0" width="38.1" height="12.0" rx="2" fill="#f7b5ac" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="234.1" y="818.0">p = .009</text>
+<text class="l" x="182" y="841.5" text-anchor="end">Zech</text>
+<rect x="190" y="824" width="44.4" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="240.4" y="834.0">4.5 (2) · 1.0×</text>
+<rect x="190" y="838.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="848.0">p = 1 (below expected)</text>
+<text class="l" x="182" y="871.5" text-anchor="end">Mal</text>
+<rect x="190" y="854" width="167.5" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="363.5" y="864.0">16.9 (2) · 3.3×</text>
+<rect x="190" y="868.0" width="16.1" height="12.0" rx="2" fill="#f8d8d4" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="212.1" y="878.0">p = .138</text>
+<text class="s" x="14" y="912">Hebrew be heavy, honour כָּבַד: rate per 10,000 words, books where it stands (OT)</text>
+<line class="a" x1="190" y1="922" x2="190" y2="1702"/>
+<text class="l" x="182" y="941.5" text-anchor="end">Gen</text>
+<rect x="190" y="924" width="11.8" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="207.8" y="934.0">1.4 (4) · 0.5×</text>
+<rect x="190" y="938.0" width="56.1" height="12.0" rx="2" fill="#f8d7d3" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="252.1" y="948.0">p = .129 (below expected)</text>
+<text class="l" x="182" y="971.5" text-anchor="end">Exod</text>
+<rect x="190" y="954" width="35.6" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="231.6" y="964.0">4.2 (10) · 1.6×</text>
+<rect x="190" y="968.0" width="47.1" height="12.0" rx="2" fill="#f8dbd7" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="243.1" y="978.0">p = .180</text>
+<text class="l" x="182" y="1001.5" text-anchor="end">Lev</text>
+<rect x="190" y="984" width="4.9" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="200.9" y="994.0">0.6 (1) · 0.2×</text>
+<rect x="190" y="998.0" width="89.6" height="12.0" rx="2" fill="#f9c9c3" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="285.6" y="1008.0">p = .038 (below expected)</text>
+<text class="l" x="182" y="1031.5" text-anchor="end">Num</text>
+<rect x="190" y="1014" width="21.9" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="217.9" y="1024.0">2.6 (6) · 1.0×</text>
+<rect x="190" y="1028.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="1038.0">p = 1 (below expected)</text>
+<text class="l" x="182" y="1061.5" text-anchor="end">Deut</text>
+<rect x="190" y="1044" width="8.4" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="204.4" y="1054.0">1.0 (2) · 0.4×</text>
+<rect x="190" y="1058.0" width="68.2" height="12.0" rx="2" fill="#f8d2cd" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="264.2" y="1068.0">p = .083 (below expected)</text>
+<text class="l" x="182" y="1091.5" text-anchor="end">Judg</text>
+<rect x="190" y="1074" width="24.0" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="220.0" y="1084.0">2.8 (4) · 1.1×</text>
+<rect x="190" y="1088.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="1098.0">p = 1</text>
+<text class="l" x="182" y="1121.5" text-anchor="end">1 Sam *</text>
+<rect x="190" y="1104" width="49.1" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="245.1" y="1114.0">5.8 (11) · 2.2×</text>
+<rect x="190" y="1118.0" width="107.1" height="12.0" rx="2" fill="#f8c1b9" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="303.1" y="1128.0">p = .020</text>
+<text class="l" x="182" y="1151.5" text-anchor="end">2 Sam</text>
+<rect x="190" y="1134" width="37.9" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="233.9" y="1144.0">4.5 (7) · 1.7×</text>
+<rect x="190" y="1148.0" width="43.3" height="12.0" rx="2" fill="#f8ddd9" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="239.3" y="1158.0">p = .206</text>
+<text class="l" x="182" y="1181.5" text-anchor="end">1 Kgs</text>
+<rect x="190" y="1164" width="9.0" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="205.0" y="1174.0">1.1 (2) · 0.4×</text>
+<rect x="190" y="1178.0" width="59.6" height="12.0" rx="2" fill="#f8d6d1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="255.6" y="1188.0">p = .114 (below expected)</text>
+<text class="l" x="182" y="1211.5" text-anchor="end">2 Kgs</text>
+<rect x="190" y="1194" width="4.9" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="200.9" y="1204.0">0.6 (1) · 0.2×</text>
+<rect x="190" y="1208.0" width="91.2" height="12.0" rx="2" fill="#f9c8c2" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="287.2" y="1218.0">p = .036 (below expected)</text>
+<text class="l" x="182" y="1241.5" text-anchor="end">1 Chr</text>
+<rect x="190" y="1224" width="27.1" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="223.1" y="1234.0">3.2 (5) · 1.2×</text>
+<rect x="190" y="1238.0" width="11.6" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="207.6" y="1248.0">p = .655</text>
+<text class="l" x="182" y="1271.5" text-anchor="end">2 Chr</text>
+<rect x="190" y="1254" width="12.9" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="208.9" y="1264.0">1.5 (3) · 0.6×</text>
+<rect x="190" y="1268.0" width="37.6" height="12.0" rx="2" fill="#f8dfdc" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="233.6" y="1278.0">p = .254 (below expected)</text>
+<text class="l" x="182" y="1301.5" text-anchor="end">Neh</text>
+<rect x="190" y="1284" width="21.6" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="217.6" y="1294.0">2.5 (2) · 1.0×</text>
+<rect x="190" y="1298.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="1308.0">p = 1 (below expected)</text>
+<text class="l" x="182" y="1331.5" text-anchor="end">Job</text>
+<rect x="190" y="1314" width="31.0" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="227.0" y="1324.0">3.7 (4) · 1.4×</text>
+<rect x="190" y="1328.0" width="17.6" height="12.0" rx="2" fill="#f7e8e5" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="213.6" y="1338.0">p = .527</text>
+<text class="l" x="182" y="1361.5" text-anchor="end">Ps</text>
+<rect x="190" y="1344" width="36.7" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="232.7" y="1354.0">4.3 (11) · 1.6×</text>
+<rect x="190" y="1358.0" width="56.1" height="12.0" rx="2" fill="#f8d7d3" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="252.1" y="1368.0">p = .129</text>
+<text class="l" x="182" y="1391.5" text-anchor="end">Prov *</text>
+<rect x="190" y="1374" width="66.8" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="262.8" y="1384.0">7.9 (7) · 2.9×</text>
+<rect x="190" y="1388.0" width="116.5" height="12.0" rx="2" fill="#f8bbb4" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="312.5" y="1398.0">p = .014</text>
+<text class="l" x="182" y="1421.5" text-anchor="end">Isa ***</text>
+<rect x="190" y="1404" width="73.7" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="269.7" y="1414.0">8.7 (20) · 3.2×</text>
+<rect x="190" y="1418.0" width="340.0" height="12.0" rx="2" fill="#cc3f37" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="1428.0">p = 4.1×10⁻⁶</text>
+<text class="l" x="182" y="1451.5" text-anchor="end">Jer</text>
+<rect x="190" y="1434" width="2.9" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="198.9" y="1444.0">0.3 (1) · 0.1×</text>
+<rect x="190" y="1448.0" width="181.6" height="12.0" rx="2" fill="#f2978c" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="377.6" y="1458.0">p = .001 (below expected)</text>
+<text class="l" x="182" y="1481.5" text-anchor="end">Lam</text>
+<rect x="190" y="1464" width="86.9" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="282.9" y="1474.0">10.3 (2) · 4.0×</text>
+<rect x="190" y="1478.0" width="57.9" height="12.0" rx="2" fill="#f8d6d2" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="253.9" y="1488.0">p = .121</text>
+<text class="l" x="182" y="1511.5" text-anchor="end">Ezek</text>
+<rect x="190" y="1494" width="9.7" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="205.7" y="1504.0">1.1 (3) · 0.4×</text>
+<rect x="190" y="1508.0" width="69.9" height="12.0" rx="2" fill="#f8d1cc" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="265.9" y="1518.0">p = .078 (below expected)</text>
+<text class="l" x="182" y="1541.5" text-anchor="end">Dan</text>
+<rect x="190" y="1524" width="21.0" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="217.0" y="1534.0">2.5 (2) · 0.9×</text>
+<rect x="190" y="1538.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="1548.0">p = 1 (below expected)</text>
+<text class="l" x="182" y="1571.5" text-anchor="end">Nah **</text>
+<rect x="190" y="1554" width="340.0" height="12.0" rx="2" fill="#104281"/>
+<text class="v" x="536.0" y="1564.0">40.2 (3) · 15.0×</text>
+<rect x="190" y="1568.0" width="187.6" height="12.0" rx="2" fill="#f19489" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="383.6" y="1578.0">p = .001</text>
+<text class="l" x="182" y="1601.5" text-anchor="end">Hab</text>
+<rect x="190" y="1584" width="94.3" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="290.3" y="1594.0">11.2 (1) · 5.0×</text>
+<rect x="190" y="1598.0" width="37.6" height="12.0" rx="2" fill="#f8dfdc" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="233.6" y="1608.0">p = .254</text>
+<text class="l" x="182" y="1631.5" text-anchor="end">Hag</text>
+<rect x="190" y="1614" width="96.4" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="292.4" y="1624.0">11.4 (1) · 5.0×</text>
+<rect x="190" y="1628.0" width="39.5" height="12.0" rx="2" fill="#f8dedb" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="235.5" y="1638.0">p = .237</text>
+<text class="l" x="182" y="1661.5" text-anchor="end">Zech</text>
+<rect x="190" y="1644" width="18.9" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="214.9" y="1654.0">2.2 (1) · 0.8×</text>
+<rect x="190" y="1658.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="1668.0">p = 1 (below expected)</text>
+<text class="l" x="182" y="1691.5" text-anchor="end">Mal</text>
+<rect x="190" y="1674" width="71.2" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="267.2" y="1684.0">8.4 (1) · 3.3×</text>
+<rect x="190" y="1688.0" width="29.4" height="12.0" rx="2" fill="#f8e3e0" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="225.4" y="1698.0">p = .343</text>
+<text class="s" x="14" y="1732">Greek glory δόξα: rate per 10,000 words, books where it stands (NT)</text>
+<line class="a" x1="190" y1="1742" x2="190" y2="2432"/>
+<text class="l" x="182" y="1761.5" text-anchor="end">Matt</text>
+<rect x="190" y="1744" width="19.8" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="215.8" y="1754.0">3.8 (7) · 0.3×</text>
+<rect x="190" y="1758.0" width="224.5" height="12.0" rx="2" fill="#e5695d" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="420.5" y="1768.0">p = 7.8×10⁻⁵ (below expected)</text>
+<text class="l" x="182" y="1791.5" text-anchor="end">Mark</text>
+<rect x="190" y="1774" width="13.8" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="209.8" y="1784.0">2.6 (3) · 0.2×</text>
+<rect x="190" y="1788.0" width="189.2" height="12.0" rx="2" fill="#ed8276" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="385.2" y="1798.0">p = 3.5×10⁻⁴ (below expected)</text>
+<text class="l" x="182" y="1821.5" text-anchor="end">Luke</text>
+<rect x="190" y="1804" width="34.6" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="230.6" y="1814.0">6.7 (13) · 0.6×</text>
+<rect x="190" y="1818.0" width="104.9" height="12.0" rx="2" fill="#f7b9b1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="300.9" y="1828.0">p = .012 (below expected)</text>
+<text class="l" x="182" y="1851.5" text-anchor="end">John</text>
+<rect x="190" y="1834" width="63.1" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="259.1" y="1844.0">12.2 (19) · 1.0×</text>
+<rect x="190" y="1848.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="1858.0">p = 1</text>
+<text class="l" x="182" y="1881.5" text-anchor="end">Acts</text>
+<rect x="190" y="1864" width="11.3" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="207.3" y="1874.0">2.2 (4) · 0.2×</text>
+<rect x="190" y="1878.0" width="340.0" height="12.0" rx="2" fill="#b52827" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="1888.0">p = 6.0×10⁻⁷ (below expected)</text>
+<text class="l" x="182" y="1911.5" text-anchor="end">Rom *</text>
+<rect x="190" y="1894" width="116.8" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="312.8" y="1904.0">22.5 (16) · 1.9×</text>
+<rect x="190" y="1908.0" width="94.1" height="12.0" rx="2" fill="#f8c0b8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="290.1" y="1918.0">p = .019</text>
+<text class="l" x="182" y="1941.5" text-anchor="end">1 Cor</text>
+<rect x="190" y="1924" width="91.2" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="287.2" y="1934.0">17.6 (12) · 1.5×</text>
+<rect x="190" y="1938.0" width="37.5" height="12.0" rx="2" fill="#f8ddd9" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="233.5" y="1948.0">p = .206</text>
+<text class="l" x="182" y="1971.5" text-anchor="end">2 Cor ***</text>
+<rect x="190" y="1954" width="220.3" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="416.3" y="1964.0">42.4 (19) · 3.5×</text>
+<rect x="190" y="1968.0" width="303.0" height="12.0" rx="2" fill="#c83b34" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="499.0" y="1978.0">p = 2.9×10⁻⁶</text>
+<text class="l" x="182" y="2001.5" text-anchor="end">Gal</text>
+<rect x="190" y="1984" width="23.3" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="219.3" y="1994.0">4.5 (1) · 0.4×</text>
+<rect x="190" y="1998.0" width="34.2" height="12.0" rx="2" fill="#f8dedb" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="230.2" y="2008.0">p = .237 (below expected)</text>
+<text class="l" x="182" y="2031.5" text-anchor="end">Eph *</text>
+<rect x="190" y="2014" width="171.5" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="367.5" y="2024.0">33.0 (8) · 2.8×</text>
+<rect x="190" y="2028.0" width="102.2" height="12.0" rx="2" fill="#f7bbb3" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="298.2" y="2038.0">p = .014</text>
+<text class="l" x="182" y="2061.5" text-anchor="end">Phil *</text>
+<rect x="190" y="2044" width="191.2" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="387.2" y="2054.0">36.8 (6) · 3.0×</text>
+<rect x="190" y="2058.0" width="92.7" height="12.0" rx="2" fill="#f8c1b9" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="288.7" y="2068.0">p = .020</text>
+<text class="l" x="182" y="2091.5" text-anchor="end">Col</text>
+<rect x="190" y="2074" width="131.2" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="327.2" y="2084.0">25.3 (4) · 2.1×</text>
+<rect x="190" y="2088.0" width="40.8" height="12.0" rx="2" fill="#f8dbd7" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="236.8" y="2098.0">p = .180</text>
+<text class="l" x="182" y="2121.5" text-anchor="end">1 Thess</text>
+<rect x="190" y="2104" width="105.2" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="301.2" y="2114.0">20.3 (3) · 1.7×</text>
+<rect x="190" y="2118.0" width="21.6" height="12.0" rx="2" fill="#f7e4e2" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="217.6" y="2128.0">p = .403</text>
+<text class="l" x="182" y="2151.5" text-anchor="end">2 Thess</text>
+<rect x="190" y="2134" width="126.1" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="322.1" y="2144.0">24.3 (2) · 2.0×</text>
+<rect x="190" y="2148.0" width="23.5" height="12.0" rx="2" fill="#f8e3e1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="219.5" y="2158.0">p = .371</text>
+<text class="l" x="182" y="2181.5" text-anchor="end">1 Tim</text>
+<rect x="190" y="2164" width="97.9" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="293.9" y="2174.0">18.9 (3) · 1.6×</text>
+<rect x="190" y="2178.0" width="17.5" height="12.0" rx="2" fill="#f7e6e4" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="213.5" y="2188.0">p = .480</text>
+<text class="l" x="182" y="2211.5" text-anchor="end">2 Tim</text>
+<rect x="190" y="2194" width="83.9" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="279.9" y="2204.0">16.2 (2) · 1.3×</text>
+<rect x="190" y="2208.0" width="10.1" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="206.1" y="2218.0">p = .655</text>
+<text class="l" x="182" y="2241.5" text-anchor="end">Titus</text>
+<rect x="190" y="2224" width="78.7" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="274.7" y="2234.0">15.2 (1) · 1.2×</text>
+<rect x="190" y="2238.0" width="6.8" height="12.0" rx="2" fill="#f7ecea" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="202.8" y="2248.0">p = .752</text>
+<text class="l" x="182" y="2271.5" text-anchor="end">Heb</text>
+<rect x="190" y="2254" width="73.3" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="269.3" y="2264.0">14.1 (7) · 1.2×</text>
+<rect x="190" y="2268.0" width="10.1" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="206.1" y="2278.0">p = .655</text>
+<text class="l" x="182" y="2301.5" text-anchor="end">Jas</text>
+<rect x="190" y="2284" width="29.7" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="225.7" y="2294.0">5.7 (1) · 0.5×</text>
+<rect x="190" y="2298.0" width="21.6" height="12.0" rx="2" fill="#f7e4e2" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="217.6" y="2308.0">p = .403 (below expected)</text>
+<text class="l" x="182" y="2331.5" text-anchor="end">1 Pet ***</text>
+<rect x="190" y="2314" width="309.2" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="505.2" y="2324.0">59.6 (10) · 5.0×</text>
+<rect x="190" y="2328.0" width="234.5" height="12.0" rx="2" fill="#e26256" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="430.5" y="2338.0">p = 5.1×10⁻⁵</text>
+<text class="l" x="182" y="2361.5" text-anchor="end">2 Pet *</text>
+<rect x="190" y="2344" width="236.2" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="432.2" y="2354.0">45.5 (5) · 3.8×</text>
+<rect x="190" y="2358.0" width="100.8" height="12.0" rx="2" fill="#f8bbb4" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="296.8" y="2368.0">p = .014</text>
+<text class="l" x="182" y="2391.5" text-anchor="end">Jude *</text>
+<rect x="190" y="2374" width="340.0" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="536.0" y="2384.0">65.5 (3) · 5.0×</text>
+<rect x="190" y="2388.0" width="91.4" height="12.0" rx="2" fill="#f9c2ba" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="287.4" y="2398.0">p = .021</text>
+<text class="l" x="182" y="2421.5" text-anchor="end">Rev</text>
+<rect x="190" y="2404" width="89.6" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="285.6" y="2414.0">17.3 (17) · 1.4×</text>
+<rect x="190" y="2418.0" width="45.5" height="12.0" rx="2" fill="#f8d9d5" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="241.5" y="2428.0">p = .147</text>
+<text class="s" x="14" y="2462">Greek glorify δοξάζω: rate per 10,000 words, books where it stands (NT)</text>
+<line class="a" x1="190" y1="2472" x2="190" y2="2862"/>
+<text class="l" x="182" y="2491.5" text-anchor="end">Matt</text>
+<rect x="190" y="2474" width="31.1" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="227.1" y="2484.0">2.2 (4) · 0.5×</text>
+<rect x="190" y="2488.0" width="50.9" height="12.0" rx="2" fill="#f8d3ce" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="246.9" y="2498.0">p = .089 (below expected)</text>
+<text class="l" x="182" y="2521.5" text-anchor="end">Mark</text>
+<rect x="190" y="2504" width="12.6" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="208.6" y="2514.0">0.9 (1) · 0.2×</text>
+<rect x="190" y="2518.0" width="78.4" height="12.0" rx="2" fill="#f9c3bc" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="274.4" y="2528.0">p = .024 (below expected)</text>
+<text class="l" x="182" y="2551.5" text-anchor="end">Luke</text>
+<rect x="190" y="2534" width="65.9" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="261.9" y="2544.0">4.6 (9) · 1.0×</text>
+<rect x="190" y="2548.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="2558.0">p = 1</text>
+<text class="l" x="182" y="2581.5" text-anchor="end">John ***</text>
+<rect x="190" y="2564" width="210.0" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="406.0" y="2574.0">14.7 (23) · 3.3×</text>
+<rect x="190" y="2578.0" width="340.0" height="12.0" rx="2" fill="#961a1c" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="2588.0">p = 9.4×10⁻⁸</text>
+<text class="l" x="182" y="2611.5" text-anchor="end">Acts</text>
+<rect x="190" y="2594" width="38.7" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="234.7" y="2604.0">2.7 (5) · 0.6×</text>
+<rect x="190" y="2608.0" width="33.2" height="12.0" rx="2" fill="#f8ddd9" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="229.2" y="2618.0">p = .206 (below expected)</text>
+<text class="l" x="182" y="2641.5" text-anchor="end">Rom</text>
+<rect x="190" y="2624" width="100.3" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="296.3" y="2634.0">7.0 (5) · 1.6×</text>
+<rect x="190" y="2638.0" width="24.1" height="12.0" rx="2" fill="#f8e2df" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="220.1" y="2648.0">p = .317</text>
+<text class="l" x="182" y="2671.5" text-anchor="end">1 Cor</text>
+<rect x="190" y="2654" width="41.8" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="237.8" y="2664.0">2.9 (2) · 0.7×</text>
+<rect x="190" y="2668.0" width="13.5" height="12.0" rx="2" fill="#f7e8e5" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="209.5" y="2678.0">p = .527 (below expected)</text>
+<text class="l" x="182" y="2701.5" text-anchor="end">2 Cor</text>
+<rect x="190" y="2684" width="95.6" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="291.6" y="2694.0">6.7 (3) · 1.5×</text>
+<rect x="190" y="2698.0" width="15.4" height="12.0" rx="2" fill="#f7e6e4" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="211.4" y="2708.0">p = .480</text>
+<text class="l" x="182" y="2731.5" text-anchor="end">Gal</text>
+<rect x="190" y="2714" width="63.9" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="259.9" y="2724.0">4.5 (1) · 1.0×</text>
+<rect x="190" y="2728.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="2738.0">p = 1</text>
+<text class="l" x="182" y="2761.5" text-anchor="end">2 Thess</text>
+<rect x="190" y="2744" width="173.4" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="369.4" y="2754.0">12.2 (1) · 2.5×</text>
+<rect x="190" y="2758.0" width="20.8" height="12.0" rx="2" fill="#f8e3e1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="216.8" y="2768.0">p = .371</text>
+<text class="l" x="182" y="2791.5" text-anchor="end">Heb</text>
+<rect x="190" y="2774" width="28.8" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="224.8" y="2784.0">2.0 (1) · 0.5×</text>
+<rect x="190" y="2788.0" width="20.8" height="12.0" rx="2" fill="#f8e3e1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="216.8" y="2798.0">p = .371 (below expected)</text>
+<text class="l" x="182" y="2821.5" text-anchor="end">1 Pet **</text>
+<rect x="190" y="2804" width="340.0" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="536.0" y="2814.0">23.8 (4) · 5.7×</text>
+<rect x="190" y="2818.0" width="102.2" height="12.0" rx="2" fill="#f6b2a9" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="298.2" y="2828.0">p = .008</text>
+<text class="l" x="182" y="2851.5" text-anchor="end">Rev</text>
+<rect x="190" y="2834" width="29.0" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="225.0" y="2844.0">2.0 (2) · 0.5×</text>
+<rect x="190" y="2848.0" width="34.6" height="12.0" rx="2" fill="#f8dcd8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="230.6" y="2858.0">p = .192 (below expected)</text>
+<text class="s" x="14" y="2894">Blue: times the expected count</text>
+<rect x="230" y="2884" width="16" height="12" rx="2" fill="#cde2fb" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="250" y="2894">&lt; ½</text>
+<rect x="304" y="2884" width="16" height="12" rx="2" fill="#9ec5f4" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="324" y="2894">½–1</text>
+<rect x="378" y="2884" width="16" height="12" rx="2" fill="#6da7ec" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="398" y="2894">1–2</text>
+<rect x="452" y="2884" width="16" height="12" rx="2" fill="#3987e5" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="472" y="2894">2–4</text>
+<rect x="526" y="2884" width="16" height="12" rx="2" fill="#256abf" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="546" y="2894">4–8</text>
+<rect x="600" y="2884" width="16" height="12" rx="2" fill="#104281" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="620" y="2894">8 +</text>
+<text class="s" x="14" y="2916">Red: p of G², its own shade</text>
+<rect x="230" y="2906" width="16" height="12" rx="2" fill="#f7efee" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="250" y="2916">1</text>
+<rect x="280" y="2906" width="16" height="12" rx="2" fill="#f9ccc6" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="300" y="2916">.05</text>
+<rect x="330" y="2906" width="16" height="12" rx="2" fill="#f7b6ae" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="350" y="2916">.01</text>
+<rect x="380" y="2906" width="16" height="12" rx="2" fill="#f19388" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="400" y="2916">.001</text>
+<rect x="430" y="2906" width="16" height="12" rx="2" fill="#e66e62" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="450" y="2916">10⁻⁴</text>
+<rect x="480" y="2906" width="16" height="12" rx="2" fill="#d64a3f" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="500" y="2916">10⁻⁵</text>
+<rect x="530" y="2906" width="16" height="12" rx="2" fill="#bb2e2b" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="550" y="2916">10⁻⁶</text>
+<rect x="580" y="2906" width="16" height="12" rx="2" fill="#971a1c" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="600" y="2916">10⁻⁷</text>
+<rect x="630" y="2906" width="16" height="12" rx="2" fill="#6e0b10" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="650" y="2916">≤ 10⁻⁸</text>
+<text class="s" x="14" y="2936">* p &lt; .05 · ** p &lt; .01 · *** p &lt; .001 (more than expected; log-likelihood G² ≥ 3.84 · 6.63 · 10.83, 1 df). Number in brackets = count.</text>
+</svg>

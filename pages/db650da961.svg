@@ -1,0 +1,234 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1100 585' width='1100' height='585' font-family='-apple-system, "PingFang TC", "Noto Sans TC", "Helvetica Neue", Arial, sans-serif' role='img' aria-label='哥林多前書的結構 The structure of 1 Corinthians: what Paul heard (1-6) and what they asked (7-16), the nine sections, the reports, περὶ δέ and οὐκ οἴδατε, the A-B-A of 8-10 and 12-14; five key words by chapter'>
+<title>哥林多前書的結構 The structure of 1 Corinthians: what Paul heard (1-6) and what they asked (7-16), the nine sections, the reports, περὶ δέ and οὐκ οἴδατε, the A-B-A of 8-10 and 12-14; five key words by chapter</title>
+<rect width='1100' height='585' fill='#fcfcfb'/>
+<defs><pattern id='hatch' width='6' height='6' patternTransform='rotate(45)' patternUnits='userSpaceOnUse'><rect width='6' height='6' fill='#fcfcfb'/><line x1='0' y1='0' x2='0' y2='6' stroke='#d9d8d3' stroke-width='3'/></pattern></defs>
+<text x='20' y='24' font-size='16' font-weight='700' fill='#0b0b0b'>哥林多前書的結構 The structure of 1 Corinthians</text>
+<text x='20' y='42' font-size='12' fill='#52514e'>寬度按每章的節數（OpenGNT）· 每個記號的經文都在建圖時由 OpenGNT 核對</text>
+<text x='20' y='74.0' font-size='12' font-weight='600' fill='#0b0b0b'>兩半</text>
+<text x='20' y='88.0' font-size='11' fill='#52514e'>two halves</text>
+<rect x='151.0' y='56' width='250.5' height='40' rx='4' fill='#9ec1ea'/>
+<text x='276.3' y='74.0' text-anchor='middle' font-size='13' fill='#0b0b0b' font-weight='600'>聽見的事 What Paul heard</text>
+<text x='276.3' y='88.0' text-anchor='middle' font-size='11' fill='#0b0b0b'>1–6</text>
+<rect x='403.5' y='56' width='635.5' height='40' rx='4' fill='#f4b9a1'/>
+<text x='721.3' y='74.0' text-anchor='middle' font-size='13' fill='#0b0b0b' font-weight='600'>信上問的事，與復活 What they asked, and the resurrection</text>
+<text x='721.3' y='88.0' text-anchor='middle' font-size='11' fill='#0b0b0b'>7–16</text>
+<text x='20' y='120.0' font-size='12' font-weight='600' fill='#0b0b0b'>九段</text>
+<text x='20' y='134.0' font-size='11' fill='#52514e'>nine sections</text>
+<rect x='151.0' y='102' width='16.3' height='40' rx='4' fill='#f7dca3'/>
+<text x='159.2' y='125.8' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>一</text>
+<rect x='169.3' y='102' width='165.0' height='40' rx='4' fill='#f5cfdd'/>
+<text x='251.8' y='120.0' text-anchor='middle' font-size='13' fill='#0b0b0b' font-weight='600'>二 分黨與智慧</text>
+<text x='251.8' y='134.0' text-anchor='middle' font-size='11' fill='#0b0b0b'>1:10–4:21</text>
+<rect x='336.3' y='102' width='65.2' height='40' rx='4' fill='#f7dca3'/>
+<text x='368.9' y='120.0' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>三 淫亂</text>
+<text x='368.9' y='132.0' text-anchor='middle' font-size='9' fill='#0b0b0b'>5–6</text>
+<rect x='403.5' y='102' width='79.5' height='40' rx='4' fill='#f5cfdd'/>
+<text x='443.3' y='120.0' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>四 婚姻</text>
+<text x='443.3' y='132.0' text-anchor='middle' font-size='9' fill='#0b0b0b'>7</text>
+<rect x='485.0' y='102' width='148.7' height='40' rx='4' fill='#f7dca3'/>
+<text x='559.4' y='120.0' text-anchor='middle' font-size='13' fill='#0b0b0b' font-weight='600'>五 祭偶像之物</text>
+<text x='559.4' y='134.0' text-anchor='middle' font-size='11' fill='#0b0b0b'>8:1–11:1</text>
+<rect x='635.7' y='102' width='65.2' height='40' rx='4' fill='#f5cfdd'/>
+<text x='668.3' y='120.0' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>六 聚會</text>
+<text x='668.3' y='132.0' text-anchor='middle' font-size='9' fill='#0b0b0b'>11:2-34</text>
+<rect x='702.9' y='102' width='169.1' height='40' rx='4' fill='#f7dca3'/>
+<text x='787.5' y='120.0' text-anchor='middle' font-size='13' fill='#0b0b0b' font-weight='600'>七 恩賜與愛</text>
+<text x='787.5' y='134.0' text-anchor='middle' font-size='11' fill='#0b0b0b'>12–14</text>
+<rect x='874.0' y='102' width='116.1' height='40' rx='4' fill='#f5cfdd'/>
+<text x='932.1' y='120.0' text-anchor='middle' font-size='13' fill='#0b0b0b' font-weight='600'>八 復活</text>
+<text x='932.1' y='134.0' text-anchor='middle' font-size='11' fill='#0b0b0b'>15</text>
+<rect x='992.1' y='102' width='46.9' height='40' rx='4' fill='#f7dca3'/>
+<text x='1015.6' y='120.0' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>九</text>
+<text x='1015.6' y='132.0' text-anchor='middle' font-size='9' fill='#0b0b0b'>16</text>
+<text x='20' y='166.0' font-size='12' font-weight='600' fill='#0b0b0b'>記號</text>
+<text x='20' y='180.0' font-size='11' fill='#52514e'>markers</text>
+<rect x='163.4' y='160' width='14' height='14' fill='#e65b5a'><title>1:11 報告</title></rect>
+<rect x='328.3' y='160' width='14' height='14' fill='#e65b5a'><title>5:1 風聞</title></rect>
+<path d='M402.5,154 l7,13 l-7,13 l-7,-13 z' fill='#0b0b0b'><title>7:1 περὶ δέ 論到</title></path>
+<text x='402.5' y='192' text-anchor='middle' font-size='10' fill='#0b0b0b'>7:1</text>
+<path d='M451.4,154 l7,13 l-7,13 l-7,-13 z' fill='#0b0b0b'><title>7:25 περὶ δέ 論到</title></path>
+<text x='451.4' y='192' text-anchor='middle' font-size='10' fill='#0b0b0b'>7:25</text>
+<path d='M484.0,154 l7,13 l-7,13 l-7,-13 z' fill='#0b0b0b'><title>8:1 περὶ δέ 論到</title></path>
+<text x='484.0' y='192' text-anchor='middle' font-size='10' fill='#0b0b0b'>8:1</text>
+<path d='M701.9,154 l7,13 l-7,13 l-7,-13 z' fill='#0b0b0b'><title>12:1 περὶ δέ 論到</title></path>
+<text x='701.9' y='192' text-anchor='middle' font-size='10' fill='#0b0b0b'>12:1</text>
+<path d='M991.1,154 l7,13 l-7,13 l-7,-13 z' fill='#0b0b0b'><title>16:1 περὶ δέ 論到</title></path>
+<text x='991.1' y='192' text-anchor='middle' font-size='10' fill='#0b0b0b'>16:1</text>
+<path d='M1013.5,154 l7,13 l-7,13 l-7,-13 z' fill='#0b0b0b'><title>16:12 περὶ δέ 論到</title></path>
+<text x='1013.5' y='192' text-anchor='middle' font-size='10' fill='#0b0b0b'>16:12</text>
+<circle cx='276.3' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>3:16 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='345.5' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>5:6 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='363.8' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>6:2 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='365.9' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>6:3 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='378.1' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>6:9 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='390.3' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>6:15 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='392.4' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>6:16 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='398.5' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>6:19 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='534.9' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>9:13 οὐκ οἴδατε 豈不知</title></circle>
+<circle cx='557.3' cy='167' r='5' fill='#198f19' stroke='#fcfcfb' stroke-width='1.5'><title>9:24 οὐκ οἴδατε 豈不知</title></circle>
+<text x='20' y='217.0' font-size='12' font-weight='600' fill='#0b0b0b'>三段式</text>
+<text x='20' y='231.0' font-size='11' fill='#52514e'>A-B-A</text>
+<rect x='485.0' y='204' width='24.5' height='26' rx='4' fill='#97d9c1'/>
+<text x='497.2' y='220.8' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>原則</text>
+<rect x='511.5' y='204' width='53.0' height='26' rx='4' fill='url(#hatch)' stroke='#d9d8d3'/>
+<text x='538.0' y='221' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>9 權利</text>
+<rect x='566.5' y='204' width='67.2' height='26' rx='4' fill='#97d9c1'/>
+<text x='600.1' y='220.8' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>實際</text>
+<rect x='702.9' y='204' width='61.1' height='26' rx='4' fill='#97d9c1'/>
+<text x='733.5' y='220.8' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>原則</text>
+<rect x='766.1' y='204' width='24.5' height='26' rx='4' fill='url(#hatch)' stroke='#d9d8d3'/>
+<text x='778.3' y='221' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>13 愛</text>
+<rect x='792.5' y='204' width='79.5' height='26' rx='4' fill='#97d9c1'/>
+<text x='832.3' y='220.8' text-anchor='middle' font-size='11' fill='#0b0b0b' font-weight='600'>實際</text>
+<line x1='150.0' y1='252' x2='150.0' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='181.6' y='271' text-anchor='middle' font-size='11' fill='#52514e'>1</text>
+<line x1='213.1' y1='252' x2='213.1' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='229.4' y='271' text-anchor='middle' font-size='11' fill='#52514e'>2</text>
+<line x1='245.7' y1='252' x2='245.7' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='269.1' y='271' text-anchor='middle' font-size='11' fill='#52514e'>3</text>
+<line x1='292.6' y1='252' x2='292.6' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='313.9' y='271' text-anchor='middle' font-size='11' fill='#52514e'>4</text>
+<line x1='335.3' y1='252' x2='335.3' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='348.6' y='271' text-anchor='middle' font-size='11' fill='#52514e'>5</text>
+<line x1='361.8' y1='252' x2='361.8' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='382.2' y='271' text-anchor='middle' font-size='11' fill='#52514e'>6</text>
+<line x1='402.5' y1='252' x2='402.5' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='443.3' y='271' text-anchor='middle' font-size='11' fill='#52514e'>7</text>
+<line x1='484.0' y1='252' x2='484.0' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='497.2' y='271' text-anchor='middle' font-size='11' fill='#52514e'>8</text>
+<line x1='510.5' y1='252' x2='510.5' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='538.0' y='271' text-anchor='middle' font-size='11' fill='#52514e'>9</text>
+<line x1='565.5' y1='252' x2='565.5' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='599.1' y='271' text-anchor='middle' font-size='11' fill='#52514e'>10</text>
+<line x1='632.7' y1='252' x2='632.7' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='667.3' y='271' text-anchor='middle' font-size='11' fill='#52514e'>11</text>
+<line x1='701.9' y1='252' x2='701.9' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='733.5' y='271' text-anchor='middle' font-size='11' fill='#52514e'>12</text>
+<line x1='765.1' y1='252' x2='765.1' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='778.3' y='271' text-anchor='middle' font-size='11' fill='#52514e'>13</text>
+<line x1='791.5' y1='252' x2='791.5' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='832.3' y='271' text-anchor='middle' font-size='11' fill='#52514e'>14</text>
+<line x1='873.0' y1='252' x2='873.0' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='932.1' y='271' text-anchor='middle' font-size='11' fill='#52514e'>15</text>
+<line x1='991.1' y1='252' x2='991.1' y2='258' stroke='#52514e' stroke-width='1'/>
+<text x='1015.6' y='271' text-anchor='middle' font-size='11' fill='#52514e'>16</text>
+<line x1='150' y1='255' x2='1040' y2='255' stroke='#52514e' stroke-width='1'/>
+<text x='20' y='271' font-size='11' fill='#52514e'>章 chapters</text>
+<text x='20' y='300' font-size='13' font-weight='700' fill='#0b0b0b'>鑰字熱度 Key words by chapter</text>
+<text x='1048' y='300' font-size='11' fill='#52514e'>全書</text>
+<text x='20' y='325' font-size='12' fill='#0b0b0b'>智慧 σοφία</text>
+<rect x='151.0' y='310' width='61.1' height='22' rx='3' fill='#95bbe9'><title>σοφία · 1 章: 8</title></rect>
+<text x='181.6' y='325' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>8</text>
+<rect x='214.1' y='310' width='30.6' height='22' rx='3' fill='#9fc1eb'><title>σοφία · 2 章: 7</title></rect>
+<text x='229.4' y='325' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>7</text>
+<rect x='246.7' y='310' width='44.8' height='22' rx='3' fill='#d9e6f5'><title>σοφία · 3 章: 1</title></rect>
+<rect x='293.6' y='310' width='40.8' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 4 章: 0</title></rect>
+<rect x='336.3' y='310' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 5 章: 0</title></rect>
+<rect x='362.8' y='310' width='38.7' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 6 章: 0</title></rect>
+<rect x='403.5' y='310' width='79.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 7 章: 0</title></rect>
+<rect x='485.0' y='310' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 8 章: 0</title></rect>
+<rect x='511.5' y='310' width='53.0' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 9 章: 0</title></rect>
+<rect x='566.5' y='310' width='65.2' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 10 章: 0</title></rect>
+<rect x='633.7' y='310' width='67.2' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 11 章: 0</title></rect>
+<rect x='702.9' y='310' width='61.1' height='22' rx='3' fill='#d9e6f5'><title>σοφία · 12 章: 1</title></rect>
+<rect x='766.1' y='310' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 13 章: 0</title></rect>
+<rect x='792.5' y='310' width='79.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 14 章: 0</title></rect>
+<rect x='874.0' y='310' width='116.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 15 章: 0</title></rect>
+<rect x='992.1' y='310' width='46.9' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σοφία · 16 章: 0</title></rect>
+<text x='1048' y='325' font-size='12' fill='#0b0b0b'>17</text>
+<text x='20' y='351' font-size='12' fill='#0b0b0b'>身體 σῶμα</text>
+<rect x='151.0' y='336' width='61.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σῶμα · 1 章: 0</title></rect>
+<rect x='214.1' y='336' width='30.6' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σῶμα · 2 章: 0</title></rect>
+<rect x='246.7' y='336' width='44.8' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σῶμα · 3 章: 0</title></rect>
+<rect x='293.6' y='336' width='40.8' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σῶμα · 4 章: 0</title></rect>
+<rect x='336.3' y='336' width='24.5' height='22' rx='3' fill='#d9e6f5'><title>σῶμα · 5 章: 1</title></rect>
+<rect x='362.8' y='336' width='38.7' height='22' rx='3' fill='#95bbe9'><title>σῶμα · 6 章: 8</title></rect>
+<text x='382.2' y='351' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>8</text>
+<rect x='403.5' y='336' width='79.5' height='22' rx='3' fill='#c6daf1'><title>σῶμα · 7 章: 3</title></rect>
+<text x='443.3' y='351' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>3</text>
+<rect x='485.0' y='336' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σῶμα · 8 章: 0</title></rect>
+<rect x='511.5' y='336' width='53.0' height='22' rx='3' fill='#d9e6f5'><title>σῶμα · 9 章: 1</title></rect>
+<rect x='566.5' y='336' width='65.2' height='22' rx='3' fill='#cfe0f3'><title>σῶμα · 10 章: 2</title></rect>
+<text x='599.1' y='351' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>2</text>
+<rect x='633.7' y='336' width='67.2' height='22' rx='3' fill='#c6daf1'><title>σῶμα · 11 章: 3</title></rect>
+<text x='667.3' y='351' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>3</text>
+<rect x='702.9' y='336' width='61.1' height='22' rx='3' fill='#347ed8'><title>σῶμα · 12 章: 18</title></rect>
+<text x='733.5' y='351' text-anchor='middle' font-size='11' font-weight='600' fill='#ffffff'>18</text>
+<rect x='766.1' y='336' width='24.5' height='22' rx='3' fill='#d9e6f5'><title>σῶμα · 13 章: 1</title></rect>
+<rect x='792.5' y='336' width='79.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σῶμα · 14 章: 0</title></rect>
+<rect x='874.0' y='336' width='116.1' height='22' rx='3' fill='#8bb5e7'><title>σῶμα · 15 章: 9</title></rect>
+<text x='932.1' y='351' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>9</text>
+<rect x='992.1' y='336' width='46.9' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>σῶμα · 16 章: 0</title></rect>
+<text x='1048' y='351' font-size='12' fill='#0b0b0b'>46</text>
+<text x='20' y='377' font-size='12' fill='#0b0b0b'>屬靈的 πνευματικός</text>
+<rect x='151.0' y='362' width='61.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 1 章: 0</title></rect>
+<rect x='214.1' y='362' width='30.6' height='22' rx='3' fill='#c6daf1'><title>πνευματικός · 2 章: 3</title></rect>
+<text x='229.4' y='377' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>3</text>
+<rect x='246.7' y='362' width='44.8' height='22' rx='3' fill='#d9e6f5'><title>πνευματικός · 3 章: 1</title></rect>
+<rect x='293.6' y='362' width='40.8' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 4 章: 0</title></rect>
+<rect x='336.3' y='362' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 5 章: 0</title></rect>
+<rect x='362.8' y='362' width='38.7' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 6 章: 0</title></rect>
+<rect x='403.5' y='362' width='79.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 7 章: 0</title></rect>
+<rect x='485.0' y='362' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 8 章: 0</title></rect>
+<rect x='511.5' y='362' width='53.0' height='22' rx='3' fill='#d9e6f5'><title>πνευματικός · 9 章: 1</title></rect>
+<rect x='566.5' y='362' width='65.2' height='22' rx='3' fill='#c6daf1'><title>πνευματικός · 10 章: 3</title></rect>
+<text x='599.1' y='377' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>3</text>
+<rect x='633.7' y='362' width='67.2' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 11 章: 0</title></rect>
+<rect x='702.9' y='362' width='61.1' height='22' rx='3' fill='#d9e6f5'><title>πνευματικός · 12 章: 1</title></rect>
+<rect x='766.1' y='362' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 13 章: 0</title></rect>
+<rect x='792.5' y='362' width='79.5' height='22' rx='3' fill='#cfe0f3'><title>πνευματικός · 14 章: 2</title></rect>
+<text x='832.3' y='377' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>2</text>
+<rect x='874.0' y='362' width='116.1' height='22' rx='3' fill='#bcd4f0'><title>πνευματικός · 15 章: 4</title></rect>
+<text x='932.1' y='377' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>4</text>
+<rect x='992.1' y='362' width='46.9' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>πνευματικός · 16 章: 0</title></rect>
+<text x='1048' y='377' font-size='12' fill='#0b0b0b'>15</text>
+<text x='20' y='403' font-size='12' fill='#0b0b0b'>愛 ἀγάπη</text>
+<rect x='151.0' y='388' width='61.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 1 章: 0</title></rect>
+<rect x='214.1' y='388' width='30.6' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 2 章: 0</title></rect>
+<rect x='246.7' y='388' width='44.8' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 3 章: 0</title></rect>
+<rect x='293.6' y='388' width='40.8' height='22' rx='3' fill='#d9e6f5'><title>ἀγάπη · 4 章: 1</title></rect>
+<rect x='336.3' y='388' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 5 章: 0</title></rect>
+<rect x='362.8' y='388' width='38.7' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 6 章: 0</title></rect>
+<rect x='403.5' y='388' width='79.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 7 章: 0</title></rect>
+<rect x='485.0' y='388' width='24.5' height='22' rx='3' fill='#d9e6f5'><title>ἀγάπη · 8 章: 1</title></rect>
+<rect x='511.5' y='388' width='53.0' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 9 章: 0</title></rect>
+<rect x='566.5' y='388' width='65.2' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 10 章: 0</title></rect>
+<rect x='633.7' y='388' width='67.2' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 11 章: 0</title></rect>
+<rect x='702.9' y='388' width='61.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 12 章: 0</title></rect>
+<rect x='766.1' y='388' width='24.5' height='22' rx='3' fill='#8bb5e7'><title>ἀγάπη · 13 章: 9</title></rect>
+<text x='778.3' y='403' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>9</text>
+<rect x='792.5' y='388' width='79.5' height='22' rx='3' fill='#d9e6f5'><title>ἀγάπη · 14 章: 1</title></rect>
+<rect x='874.0' y='388' width='116.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἀγάπη · 15 章: 0</title></rect>
+<rect x='992.1' y='388' width='46.9' height='22' rx='3' fill='#cfe0f3'><title>ἀγάπη · 16 章: 2</title></rect>
+<text x='1015.6' y='403' text-anchor='middle' font-size='11' font-weight='600' fill='#0b0b0b'>2</text>
+<text x='1048' y='403' font-size='12' fill='#0b0b0b'>14</text>
+<text x='20' y='429' font-size='12' fill='#0b0b0b'>復活 ἐγείρω</text>
+<rect x='151.0' y='414' width='61.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 1 章: 0</title></rect>
+<rect x='214.1' y='414' width='30.6' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 2 章: 0</title></rect>
+<rect x='246.7' y='414' width='44.8' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 3 章: 0</title></rect>
+<rect x='293.6' y='414' width='40.8' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 4 章: 0</title></rect>
+<rect x='336.3' y='414' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 5 章: 0</title></rect>
+<rect x='362.8' y='414' width='38.7' height='22' rx='3' fill='#d9e6f5'><title>ἐγείρω · 6 章: 1</title></rect>
+<rect x='403.5' y='414' width='79.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 7 章: 0</title></rect>
+<rect x='485.0' y='414' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 8 章: 0</title></rect>
+<rect x='511.5' y='414' width='53.0' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 9 章: 0</title></rect>
+<rect x='566.5' y='414' width='65.2' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 10 章: 0</title></rect>
+<rect x='633.7' y='414' width='67.2' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 11 章: 0</title></rect>
+<rect x='702.9' y='414' width='61.1' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 12 章: 0</title></rect>
+<rect x='766.1' y='414' width='24.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 13 章: 0</title></rect>
+<rect x='792.5' y='414' width='79.5' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 14 章: 0</title></rect>
+<rect x='874.0' y='414' width='116.1' height='22' rx='3' fill='#2a78d6'><title>ἐγείρω · 15 章: 19</title></rect>
+<text x='932.1' y='429' text-anchor='middle' font-size='11' font-weight='600' fill='#ffffff'>19</text>
+<rect x='992.1' y='414' width='46.9' height='22' rx='3' fill='#fcfcfb' stroke='#d9d8d3'><title>ἐγείρω · 16 章: 0</title></rect>
+<text x='1048' y='429' font-size='12' fill='#0b0b0b'>20</text>
+<text x='20' y='462' font-size='11' fill='#52514e'>次數 count</text>
+<rect x='90' y='452' width='22' height='13' rx='3' fill='#d9e6f5'/><text x='118' y='462' font-size='11' fill='#0b0b0b'>1</text>
+<rect x='160' y='452' width='22' height='13' rx='3' fill='#cfe0f3'/><text x='188' y='462' font-size='11' fill='#0b0b0b'>2</text>
+<rect x='230' y='452' width='22' height='13' rx='3' fill='#8bb5e7'/><text x='258' y='462' font-size='11' fill='#0b0b0b'>9</text>
+<rect x='300' y='452' width='22' height='13' rx='3' fill='#2a78d6'/><text x='328' y='462' font-size='11' fill='#0b0b0b'>19</text>
+<rect x='370' y='452' width='22' height='13' rx='3' fill='#fcfcfb' stroke='#d9d8d3'/><text x='398' y='462' font-size='11' fill='#0b0b0b'>0</text>
+<rect x='20' y='482' width='14' height='14' fill='#e65b5a'/><text x='40' y='493' font-size='11' fill='#0b0b0b'>保羅聽見的：革來氏家裏的人報告紛爭（1:11）；風聞淫亂（5:1）</text>
+<path d='M27,498 l6,11 l-6,11 l-6,-11 z' fill='#0b0b0b'/><text x='40' y='513' font-size='11' fill='#0b0b0b'>περὶ δέ「論到」：7:1；7:25；8:1；12:1；16:1；16:12</text>
+<circle cx='27' cy='529' r='5' fill='#198f19'/><text x='40' y='533' font-size='11' fill='#0b0b0b'>οὐκ οἴδατε「豈不知」：3:16；5:6；6:2；6:3；6:9；6:15；6:16；6:19；9:13；9:24</text>
+<rect x='19' y='543' width='16' height='12' rx='2' fill='url(#hatch)' stroke='#d9d8d3'/><text x='40' y='553' font-size='11' fill='#0b0b0b'>三段式：原則（8；12）· 像離題的中段（9 保羅放下權利；13 愛）· 實際（10；14）（第 6 段）</text>
+</svg>

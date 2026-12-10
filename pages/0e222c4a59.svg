@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="826" viewBox="0 0 680 826" role="img" aria-label="demons, unclean spirits 鬼、鬼魔 — by book">
+<style>
+.t{font:600 15px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#0b0b0b}
+.s{font:12px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#52514e}
+.l{font:13px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#0b0b0b}
+.v{font:12px system-ui,-apple-system,sans-serif;fill:#52514e;font-variant-numeric:tabular-nums}
+.b{fill:#2a78d6}.g{stroke:#e1e0d9;stroke-width:1}.a{stroke:#c3c2b7;stroke-width:1}.bg{fill:#fcfcfb}
+@media (prefers-color-scheme:dark){.t,.l{fill:#f0efec}.s,.v{fill:#c3c2b7}.b{fill:#3987e5}.g{stroke:#2c2c2a}.a{stroke:#383835}.bg{fill:#1a1a19}}
+</style>
+<rect class="bg" x="0" y="0" width="680" height="826" rx="8"/>
+<text class="t" x="14" y="26">demons, unclean spirits 鬼、鬼魔 — by book</text>
+<text class="s" x="14" y="62">Hebrew demon שֵׁד: rate per 10,000 words, books where it stands (OT)</text>
+<line class="a" x1="190" y1="72" x2="190" y2="132"/>
+<text class="l" x="182" y="91.5" text-anchor="end">Deut</text>
+<rect x="190" y="74" width="340.0" height="12.0" rx="2" fill="#104281"/>
+<text class="v" x="536.0" y="84.0">0.5 (1) · 10.0×</text>
+<rect x="190" y="88.0" width="310.1" height="12.0" rx="2" fill="#f8cfca" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="506.1" y="98.0">p = .065</text>
+<text class="l" x="182" y="121.5" text-anchor="end">Ps</text>
+<rect x="190" y="104" width="265.2" height="12.0" rx="2" fill="#104281"/>
+<text class="v" x="461.2" y="114.0">0.4 (1) · 10.0×</text>
+<rect x="190" y="118.0" width="282.3" height="12.0" rx="2" fill="#f8d2cd" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="478.3" y="128.0">p = .083</text>
+<text class="s" x="14" y="162">Greek demon δαιμόνιον: rate per 10,000 words, books where it stands (NT)</text>
+<line class="a" x1="190" y1="172" x2="190" y2="442"/>
+<text class="l" x="182" y="191.5" text-anchor="end">Matt</text>
+<rect x="190" y="174" width="172.7" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="368.7" y="184.0">6.0 (11) · 1.3×</text>
+<rect x="190" y="188.0" width="31.6" height="12.0" rx="2" fill="#f8e3e0" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="227.6" y="198.0">p = .343</text>
+<text class="l" x="182" y="221.5" text-anchor="end">Mark **</text>
+<rect x="190" y="204" width="331.1" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="527.1" y="214.0">11.5 (13) · 2.5×</text>
+<rect x="190" y="218.0" width="182.8" height="12.0" rx="2" fill="#f39e94" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="378.8" y="228.0">p = .002</text>
+<text class="l" x="182" y="251.5" text-anchor="end">Luke ***</text>
+<rect x="190" y="234" width="340.0" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="536.0" y="244.0">11.8 (23) · 2.6×</text>
+<rect x="190" y="248.0" width="340.0" height="12.0" rx="2" fill="#d74a3f" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="258.0">p = 1.0×10⁻⁵</text>
+<text class="l" x="182" y="281.5" text-anchor="end">John</text>
+<rect x="190" y="264" width="110.6" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="306.6" y="274.0">3.8 (6) · 0.8×</text>
+<rect x="190" y="278.0" width="12.5" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="208.5" y="288.0">p = .655 (below expected)</text>
+<text class="l" x="182" y="311.5" text-anchor="end">Acts</text>
+<rect x="190" y="294" width="15.5" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="211.5" y="304.0">0.5 (1) · 0.1×</text>
+<rect x="190" y="308.0" width="214.8" height="12.0" rx="2" fill="#f08d82" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="410.8" y="318.0">p = 7.0×10⁻⁴ (below expected)</text>
+<text class="l" x="182" y="341.5" text-anchor="end">1 Cor</text>
+<rect x="190" y="324" width="168.7" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="364.7" y="334.0">5.9 (4) · 1.3×</text>
+<rect x="190" y="338.0" width="12.5" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="208.5" y="348.0">p = .655</text>
+<text class="l" x="182" y="371.5" text-anchor="end">1 Tim</text>
+<rect x="190" y="354" width="181.1" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="377.1" y="364.0">6.3 (1) · 1.4×</text>
+<rect x="190" y="368.0" width="8.4" height="12.0" rx="2" fill="#f7ecea" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="204.4" y="378.0">p = .752</text>
+<text class="l" x="182" y="401.5" text-anchor="end">Jas</text>
+<rect x="190" y="384" width="165.0" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="361.0" y="394.0">5.7 (1) · 1.2×</text>
+<rect x="190" y="398.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="408.0">p = 1</text>
+<text class="l" x="182" y="431.5" text-anchor="end">Rev</text>
+<rect x="190" y="414" width="87.8" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="283.8" y="424.0">3.0 (3) · 0.7×</text>
+<rect x="190" y="428.0" width="24.4" height="12.0" rx="2" fill="#f7e5e3" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="220.4" y="438.0">p = .439 (below expected)</text>
+<text class="s" x="14" y="472">Greek demon δαίμων: rate per 10,000 words, books where it stands (NT)</text>
+<line class="a" x1="190" y1="482" x2="190" y2="512"/>
+<text class="l" x="182" y="501.5" text-anchor="end">Matt *</text>
+<rect x="190" y="484" width="340.0" height="12.0" rx="2" fill="#104281"/>
+<text class="v" x="536.0" y="494.0">0.6 (1) · 10.0×</text>
+<rect x="190" y="498.0" width="340.0" height="12.0" rx="2" fill="#f9cbc5" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="508.0">p = .046</text>
+<text class="s" x="14" y="542">Greek verb, to be possessed by a demon δαιμονίζομαι: rate per 10,000 words, books where it stands (NT)</text>
+<line class="a" x1="190" y1="552" x2="190" y2="672"/>
+<text class="l" x="182" y="571.5" text-anchor="end">Matt ***</text>
+<rect x="190" y="554" width="340.0" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="536.0" y="564.0">3.8 (7) · 4.1×</text>
+<rect x="190" y="568.0" width="340.0" height="12.0" rx="2" fill="#ef897d" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="578.0">p = 5.3×10⁻⁴</text>
+<text class="l" x="182" y="601.5" text-anchor="end">Mark *</text>
+<rect x="190" y="584" width="315.1" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="511.1" y="594.0">3.5 (4) · 3.6×</text>
+<rect x="190" y="598.0" width="178.7" height="12.0" rx="2" fill="#f8c0b8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="374.7" y="608.0">p = .019</text>
+<text class="l" x="182" y="631.5" text-anchor="end">Luke</text>
+<rect x="190" y="614" width="45.4" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="241.4" y="624.0">0.5 (1) · 0.6×</text>
+<rect x="190" y="628.0" width="33.1" height="12.0" rx="2" fill="#f7e6e4" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="229.1" y="638.0">p = .480 (below expected)</text>
+<text class="l" x="182" y="661.5" text-anchor="end">John</text>
+<rect x="190" y="644" width="57.0" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="253.0" y="654.0">0.6 (1) · 0.7×</text>
+<rect x="190" y="658.0" width="19.1" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="215.1" y="668.0">p = .655 (below expected)</text>
+<text class="s" x="14" y="702">Greek adjective, demon-like δαιμονιώδης: rate per 10,000 words, books where it stands (NT)</text>
+<line class="a" x1="190" y1="712" x2="190" y2="742"/>
+<text class="l" x="182" y="731.5" text-anchor="end">Jas **</text>
+<rect x="190" y="714" width="340.0" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="536.0" y="724.0">5.7 (1)</text>
+<rect x="190" y="728.0" width="340.0" height="12.0" rx="2" fill="#f4a59b" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="738.0">p = .003</text>
+<text class="s" x="14" y="774">Blue: times the expected count</text>
+<rect x="230" y="764" width="16" height="12" rx="2" fill="#cde2fb" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="250" y="774">&lt; ½</text>
+<rect x="304" y="764" width="16" height="12" rx="2" fill="#9ec5f4" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="324" y="774">½–1</text>
+<rect x="378" y="764" width="16" height="12" rx="2" fill="#6da7ec" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="398" y="774">1–2</text>
+<rect x="452" y="764" width="16" height="12" rx="2" fill="#3987e5" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="472" y="774">2–4</text>
+<rect x="526" y="764" width="16" height="12" rx="2" fill="#256abf" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="546" y="774">4–8</text>
+<rect x="600" y="764" width="16" height="12" rx="2" fill="#104281" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="620" y="774">8 +</text>
+<text class="s" x="14" y="796">Red: p of G², its own shade</text>
+<rect x="230" y="786" width="16" height="12" rx="2" fill="#f7efee" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="250" y="796">1</text>
+<rect x="280" y="786" width="16" height="12" rx="2" fill="#f9ccc6" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="300" y="796">.05</text>
+<rect x="330" y="786" width="16" height="12" rx="2" fill="#f7b6ae" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="350" y="796">.01</text>
+<rect x="380" y="786" width="16" height="12" rx="2" fill="#f19388" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="400" y="796">.001</text>
+<rect x="430" y="786" width="16" height="12" rx="2" fill="#e66e62" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="450" y="796">10⁻⁴</text>
+<rect x="480" y="786" width="16" height="12" rx="2" fill="#d64a3f" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="500" y="796">10⁻⁵</text>
+<rect x="530" y="786" width="16" height="12" rx="2" fill="#bb2e2b" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="550" y="796">10⁻⁶</text>
+<rect x="580" y="786" width="16" height="12" rx="2" fill="#971a1c" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="600" y="796">10⁻⁷</text>
+<rect x="630" y="786" width="16" height="12" rx="2" fill="#6e0b10" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="650" y="796">≤ 10⁻⁸</text>
+<text class="s" x="14" y="816">* p &lt; .05 · ** p &lt; .01 · *** p &lt; .001 (more than expected; log-likelihood G² ≥ 3.84 · 6.63 · 10.83, 1 df). Number in brackets = count.</text>
+</svg>

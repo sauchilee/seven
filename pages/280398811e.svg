@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="1256" viewBox="0 0 680 1256" role="img" aria-label="faith and unbelief 信與不信 — by section">
+<style>
+.t{font:600 15px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#0b0b0b}
+.s{font:12px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#52514e}
+.l{font:13px system-ui,-apple-system,'PingFang TC',sans-serif;fill:#0b0b0b}
+.v{font:12px system-ui,-apple-system,sans-serif;fill:#52514e;font-variant-numeric:tabular-nums}
+.b{fill:#2a78d6}.g{stroke:#e1e0d9;stroke-width:1}.a{stroke:#c3c2b7;stroke-width:1}.bg{fill:#fcfcfb}
+@media (prefers-color-scheme:dark){.t,.l{fill:#f0efec}.s,.v{fill:#c3c2b7}.b{fill:#3987e5}.g{stroke:#2c2c2a}.a{stroke:#383835}.bg{fill:#1a1a19}}
+</style>
+<rect class="bg" x="0" y="0" width="680" height="1256" rx="8"/>
+<text class="t" x="14" y="26">faith and unbelief 信與不信 — by section</text>
+<text class="s" x="14" y="62">Hebrew believe אָמַן (OT): rate per 10,000 words</text>
+<line class="a" x1="190" y1="72" x2="190" y2="222"/>
+<text class="l" x="182" y="91.5" text-anchor="end">Law</text>
+<rect x="190" y="74" width="100.9" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="296.9" y="84.0">1.9 (21) · 0.7×</text>
+<rect x="190" y="88.0" width="59.5" height="12.0" rx="2" fill="#f8d3ce" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="255.5" y="98.0">p = .089 (below expected)</text>
+<text class="l" x="182" y="121.5" text-anchor="end">History</text>
+<rect x="190" y="104" width="101.9" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="297.9" y="114.0">1.9 (29) · 0.7×</text>
+<rect x="190" y="118.0" width="78.7" height="12.0" rx="2" fill="#f9cac3" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="274.7" y="128.0">p = .040 (below expected)</text>
+<text class="l" x="182" y="151.5" text-anchor="end">Wisdom and Poetry ***</text>
+<rect x="190" y="134" width="340.0" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="536.0" y="144.0">6.3 (32) · 2.5×</text>
+<rect x="190" y="148.0" width="340.0" height="12.0" rx="2" fill="#bb2e2b" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="158.0">p = 9.6×10⁻⁷</text>
+<text class="l" x="182" y="181.5" text-anchor="end">Major Prophets</text>
+<rect x="190" y="164" width="128.0" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="324.0" y="174.0">2.4 (21) · 0.9×</text>
+<rect x="190" y="178.0" width="7.0" height="12.0" rx="2" fill="#f7ecea" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="203.0" y="188.0">p = .752 (below expected)</text>
+<text class="l" x="182" y="211.5" text-anchor="end">Minor Prophets</text>
+<rect x="190" y="194" width="137.2" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="333.2" y="204.0">2.5 (5) · 1.0×</text>
+<rect x="190" y="208.0" width="1.5" height="12.0" rx="2" fill="#f7efee" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="197.5" y="218.0">p = 1</text>
+<text class="s" x="14" y="252">Hebrew faithfulness אֱמוּנָה (OT): rate per 10,000 words</text>
+<line class="a" x1="190" y1="262" x2="190" y2="412"/>
+<text class="l" x="182" y="281.5" text-anchor="end">Law</text>
+<rect x="190" y="264" width="16.8" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="212.8" y="274.0">0.3 (3) · 0.2×</text>
+<rect x="190" y="278.0" width="120.6" height="12.0" rx="2" fill="#e36458" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="316.6" y="288.0">p = 5.7×10⁻⁵ (below expected)</text>
+<text class="l" x="182" y="311.5" text-anchor="end">History</text>
+<rect x="190" y="294" width="44.1" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="240.1" y="304.0">0.7 (11) · 0.6×</text>
+<rect x="190" y="308.0" width="54.5" height="12.0" rx="2" fill="#f7b9b1" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="250.5" y="318.0">p = .012 (below expected)</text>
+<text class="l" x="182" y="341.5" text-anchor="end">Wisdom and Poetry ***</text>
+<rect x="190" y="324" width="340.0" height="12.0" rx="2" fill="#256abf"/>
+<text class="v" x="536.0" y="334.0">5.5 (28) · 4.3×</text>
+<rect x="190" y="338.0" width="340.0" height="12.0" rx="2" fill="#6e0b10" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="348.0">p = 1.1×10⁻¹²</text>
+<text class="l" x="182" y="371.5" text-anchor="end">Major Prophets</text>
+<rect x="190" y="354" width="70.1" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="266.1" y="364.0">1.1 (10) · 0.9×</text>
+<rect x="190" y="368.0" width="5.2" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="201.2" y="378.0">p = .655 (below expected)</text>
+<text class="l" x="182" y="401.5" text-anchor="end">Minor Prophets</text>
+<rect x="190" y="384" width="62.7" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="258.7" y="394.0">1.0 (2) · 0.8×</text>
+<rect x="190" y="398.0" width="3.5" height="12.0" rx="2" fill="#f7ecea" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="199.5" y="408.0">p = .752 (below expected)</text>
+<text class="s" x="14" y="442">Hebrew rebel מָרָה (OT): rate per 10,000 words</text>
+<line class="a" x1="190" y1="452" x2="190" y2="602"/>
+<text class="l" x="182" y="471.5" text-anchor="end">Law</text>
+<rect x="190" y="454" width="153.4" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="349.4" y="464.0">1.0 (11) · 0.9×</text>
+<rect x="190" y="468.0" width="19.5" height="12.0" rx="2" fill="#f7ecea" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="215.5" y="478.0">p = .752 (below expected)</text>
+<text class="l" x="182" y="501.5" text-anchor="end">History</text>
+<rect x="190" y="484" width="82.2" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="278.2" y="494.0">0.5 (8) · 0.5×</text>
+<rect x="190" y="498.0" width="340.0" height="12.0" rx="2" fill="#f6b0a8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="508.0">p = .007 (below expected)</text>
+<text class="l" x="182" y="531.5" text-anchor="end">Wisdom and Poetry *</text>
+<rect x="190" y="514" width="340.0" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="536.0" y="524.0">2.1 (11) · 2.0×</text>
+<rect x="190" y="528.0" width="262.9" height="12.0" rx="2" fill="#f9c2ba" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="458.9" y="538.0">p = .021</text>
+<text class="l" x="182" y="561.5" text-anchor="end">Major Prophets</text>
+<rect x="190" y="544" width="249.9" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="445.9" y="554.0">1.6 (14) · 1.5×</text>
+<rect x="190" y="558.0" width="152.8" height="12.0" rx="2" fill="#f8d5d0" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="348.8" y="568.0">p = .107</text>
+<text class="l" x="182" y="591.5" text-anchor="end">Minor Prophets</text>
+<rect x="190" y="574" width="80.7" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="276.7" y="584.0">0.5 (1) · 0.5×</text>
+<rect x="190" y="588.0" width="62.1" height="12.0" rx="2" fill="#f7e4e2" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="258.1" y="598.0">p = .403 (below expected)</text>
+<text class="s" x="14" y="632">Greek faith πιστ- (NT): rate per 10,000 words</text>
+<line class="a" x1="190" y1="642" x2="190" y2="792"/>
+<text class="l" x="182" y="661.5" text-anchor="end">Gospels</text>
+<rect x="190" y="644" width="124.8" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="320.8" y="654.0">25.9 (168) · 0.6×</text>
+<rect x="190" y="658.0" width="243.2" height="12.0" rx="2" fill="#6e0b10" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="439.2" y="668.0">p = 3.8×10⁻¹⁵ (below expected)</text>
+<text class="l" x="182" y="691.5" text-anchor="end">Acts</text>
+<rect x="190" y="674" width="146.0" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="342.0" y="684.0">30.4 (56) · 0.8×</text>
+<rect x="190" y="688.0" width="28.2" height="12.0" rx="2" fill="#f9c2ba" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="224.2" y="698.0">p = .021 (below expected)</text>
+<text class="l" x="182" y="721.5" text-anchor="end">Paul&#x27;s letters ***</text>
+<rect x="190" y="704" width="340.0" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="536.0" y="714.0">70.7 (229) · 1.8×</text>
+<rect x="190" y="718.0" width="340.0" height="12.0" rx="2" fill="#6e0b10" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="728.0">p = 6.9×10⁻²¹</text>
+<text class="l" x="182" y="751.5" text-anchor="end">Hebrews and the General letters ***</text>
+<rect x="190" y="734" width="330.1" height="12.0" rx="2" fill="#6da7ec"/>
+<text class="v" x="526.1" y="744.0">68.6 (86) · 1.7×</text>
+<rect x="190" y="748.0" width="100.7" height="12.0" rx="2" fill="#bc2f2c" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="296.7" y="758.0">p = 1.1×10⁻⁶</text>
+<text class="l" x="182" y="781.5" text-anchor="end">Revelation</text>
+<rect x="190" y="764" width="58.6" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="254.6" y="774.0">12.2 (12) · 0.3×</text>
+<rect x="190" y="778.0" width="115.1" height="12.0" rx="2" fill="#9e1d1e" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="311.1" y="788.0">p = 1.5×10⁻⁷ (below expected)</text>
+<text class="s" x="14" y="822">Greek unbelief ἀπιστ- (NT): rate per 10,000 words</text>
+<line class="a" x1="190" y1="832" x2="190" y2="982"/>
+<text class="l" x="182" y="851.5" text-anchor="end">Gospels</text>
+<rect x="190" y="834" width="96.3" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="292.3" y="844.0">2.0 (13) · 0.7×</text>
+<rect x="190" y="848.0" width="100.6" height="12.0" rx="2" fill="#f9c8c2" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="296.6" y="858.0">p = .036 (below expected)</text>
+<text class="l" x="182" y="881.5" text-anchor="end">Acts</text>
+<rect x="190" y="864" width="51.7" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="247.7" y="874.0">1.1 (2) · 0.4×</text>
+<rect x="190" y="878.0" width="82.6" height="12.0" rx="2" fill="#f8cfca" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="278.6" y="888.0">p = .065 (below expected)</text>
+<text class="l" x="182" y="911.5" text-anchor="end">Paul&#x27;s letters ***</text>
+<rect x="190" y="894" width="340.0" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="536.0" y="904.0">7.1 (23) · 2.3×</text>
+<rect x="190" y="908.0" width="340.0" height="12.0" rx="2" fill="#da4d41" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="918.0">p = 1.3×10⁻⁵</text>
+<text class="l" x="182" y="941.5" text-anchor="end">Hebrews and the General letters</text>
+<rect x="190" y="924" width="114.5" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="310.5" y="934.0">2.4 (3) · 0.8×</text>
+<rect x="190" y="938.0" width="12.8" height="12.0" rx="2" fill="#f7eae8" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="208.8" y="948.0">p = .655 (below expected)</text>
+<text class="l" x="182" y="971.5" text-anchor="end">Revelation</text>
+<rect x="190" y="954" width="48.8" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="244.8" y="964.0">1.0 (1) · 0.3×</text>
+<rect x="190" y="968.0" width="53.9" height="12.0" rx="2" fill="#f8dad6" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="249.9" y="978.0">p = .168 (below expected)</text>
+<text class="s" x="14" y="1012">Greek disobedience ἀπειθ- (NT): rate per 10,000 words</text>
+<line class="a" x1="190" y1="1022" x2="190" y2="1172"/>
+<text class="l" x="182" y="1041.5" text-anchor="end">Gospels</text>
+<rect x="190" y="1024" width="16.5" height="12.0" rx="2" fill="#cde2fb"/>
+<text class="v" x="212.5" y="1034.0">0.3 (2) · 0.2×</text>
+<rect x="190" y="1038.0" width="340.0" height="12.0" rx="2" fill="#d1443b" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="536.0" y="1048.0">p = 6.3×10⁻⁶ (below expected)</text>
+<text class="l" x="182" y="1071.5" text-anchor="end">Acts</text>
+<rect x="190" y="1054" width="86.9" height="12.0" rx="2" fill="#9ec5f4"/>
+<text class="v" x="282.9" y="1064.0">1.6 (3) · 0.8×</text>
+<rect x="190" y="1068.0" width="8.1" height="12.0" rx="2" fill="#f7ecea" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="204.1" y="1078.0">p = .752 (below expected)</text>
+<text class="l" x="182" y="1101.5" text-anchor="end">Paul&#x27;s letters **</text>
+<rect x="190" y="1084" width="230.2" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="426.2" y="1094.0">4.3 (14) · 2.2×</text>
+<rect x="190" y="1098.0" width="184.9" height="12.0" rx="2" fill="#f2998e" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="380.9" y="1108.0">p = .001</text>
+<text class="l" x="182" y="1131.5" text-anchor="end">Hebrews and the General letters **</text>
+<rect x="190" y="1114" width="340.0" height="12.0" rx="2" fill="#3987e5"/>
+<text class="v" x="536.0" y="1124.0">6.4 (8) · 3.2×</text>
+<rect x="190" y="1128.0" width="171.0" height="12.0" rx="2" fill="#f3a096" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="367.0" y="1138.0">p = .002</text>
+<text class="l" x="182" y="1161.5" text-anchor="end">Revelation</text>
+<text class="v" x="196.0" y="1154.0">0.0 (0) · 0.0×</text>
+<rect x="190" y="1158.0" width="87.7" height="12.0" rx="2" fill="#f9cbc5" stroke="#e1c9c6" stroke-width=".4"/>
+<text class="v" x="283.7" y="1168.0">p = .046 (below expected)</text>
+<text class="s" x="14" y="1204">Blue: times the expected count</text>
+<rect x="230" y="1194" width="16" height="12" rx="2" fill="#cde2fb" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="250" y="1204">&lt; ½</text>
+<rect x="304" y="1194" width="16" height="12" rx="2" fill="#9ec5f4" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="324" y="1204">½–1</text>
+<rect x="378" y="1194" width="16" height="12" rx="2" fill="#6da7ec" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="398" y="1204">1–2</text>
+<rect x="452" y="1194" width="16" height="12" rx="2" fill="#3987e5" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="472" y="1204">2–4</text>
+<rect x="526" y="1194" width="16" height="12" rx="2" fill="#256abf" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="546" y="1204">4–8</text>
+<rect x="600" y="1194" width="16" height="12" rx="2" fill="#104281" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="620" y="1204">8 +</text>
+<text class="s" x="14" y="1226">Red: p of G², its own shade</text>
+<rect x="230" y="1216" width="16" height="12" rx="2" fill="#f7efee" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="250" y="1226">1</text>
+<rect x="280" y="1216" width="16" height="12" rx="2" fill="#f9ccc6" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="300" y="1226">.05</text>
+<rect x="330" y="1216" width="16" height="12" rx="2" fill="#f7b6ae" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="350" y="1226">.01</text>
+<rect x="380" y="1216" width="16" height="12" rx="2" fill="#f19388" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="400" y="1226">.001</text>
+<rect x="430" y="1216" width="16" height="12" rx="2" fill="#e66e62" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="450" y="1226">10⁻⁴</text>
+<rect x="480" y="1216" width="16" height="12" rx="2" fill="#d64a3f" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="500" y="1226">10⁻⁵</text>
+<rect x="530" y="1216" width="16" height="12" rx="2" fill="#bb2e2b" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="550" y="1226">10⁻⁶</text>
+<rect x="580" y="1216" width="16" height="12" rx="2" fill="#971a1c" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="600" y="1226">10⁻⁷</text>
+<rect x="630" y="1216" width="16" height="12" rx="2" fill="#6e0b10" stroke="#c3c2b7" stroke-width=".5"/>
+<text class="s" x="650" y="1226">≤ 10⁻⁸</text>
+<text class="s" x="14" y="1246">* p &lt; .05 · ** p &lt; .01 · *** p &lt; .001 (more than expected; log-likelihood G² ≥ 3.84 · 6.63 · 10.83, 1 df). Number in brackets = count.</text>
+</svg>
