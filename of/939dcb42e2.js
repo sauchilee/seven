@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["939dcb42e2"]={"kw":{"zh":["兩岸與西方","系列","草稿","耶和華","台灣","接待客旅","羔羊","禱告","平安","神的兒子","盼望","世界"],"en":["China","Taiwan","West","Strait","Draft","Hong Kong","revelation","Daniel","Oct","king","heart","will"],"org":[]}};

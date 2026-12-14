@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["2f493f5679"]={"kw":{"zh":["第二課","基督再來","聖經","真理","身體","復活","耶穌","榮耀","審判","知道","以諾","禱告"],"en":["Christ","will","glory","Bible","Jesus","heaven","kingdom","truth","coming","prophecy","Volumes","Extreme"],"org":[]}};

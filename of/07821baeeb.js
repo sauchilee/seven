@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["07821baeeb"]={"kw":{"zh":["第三號令與六月節","自由","福音","戈登・格蘭傑","加爾維斯敦","教會","羅馬","基督"],"en":["General","Order","Juneteenth","freedom","Texas","June","law","remain","will","church","sin","Christ"],"org":[]}};

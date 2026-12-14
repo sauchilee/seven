@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["f7995e0e62"]={"kw":{"zh":["希伯來書","章關鍵詞","安息","聖潔","呼召","救恩","悔改","祭司","教會","榮耀","盼望","聖靈"],"en":["Hebrews","Hebrew","will","BTB","LXX","common","rest","Joshua","name","Jesus","priest","refuge"],"org":[]}};

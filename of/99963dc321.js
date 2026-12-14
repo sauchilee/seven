@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["99963dc321"]={"kw":{"zh":["教師手冊","牧人","聖潔"],"en":["WST","Trainer","Shepherd","holy","God","fellowship","Abraham","earth","will","blessing","offspring","Jesus"],"org":[]}};

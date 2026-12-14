@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["3662d57ae8"]={"kw":{"zh":["生命","生命的奧秘","奧秘","受造的生命","地球","太陽系與宇宙","活物","聖經","氣息","創造","基督","見證"],"en":["mystery","of life","life","earth","spirit","world","scripture","Adopted","man","soul","wind","creation"],"org":[]}};

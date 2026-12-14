@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["8cb79f4389"]={"kw":{"zh":["創世記","六日","經文怎樣說","參考","聖經","猶太","傳統","世界","預表","創造","完成","安息"],"en":["creation","What","Reference","Genesis","Gen","Sabbath","testament","James","Andrew","David","age","earth"],"org":[]}};

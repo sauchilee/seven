@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["267bce2869"]={"kw":{"zh":["新天新地","審判","基督","末世","聖經","世界","創造","咒詛","敗壞","更新","新耶路撒冷","耶路撒冷"],"en":["earth","heaven","new Jerusalem","Jerusalem","world","God","promise","will","creation","corruption","fire","judgment"],"org":[]}};

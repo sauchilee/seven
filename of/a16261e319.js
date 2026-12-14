@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["a16261e319"]={"kw":{"zh":["氣候變遷","系列","數據","研究與個案","草稿","耶和華","伊甸","充滿","世界","住在","活物","盼望"],"en":["Climate","Draft","CUV","God","man","Eden","keep","Keeling","Eve","will","world","NASA"],"org":[]}};

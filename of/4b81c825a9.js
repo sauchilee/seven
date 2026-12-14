@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["4b81c825a9"]={"kw":{"zh":["聖地","以色列","以色列地與耶路撒","耶路撒冷","系列","草稿","聖殿","啟示","耶和華","永遠","平安","看見"],"en":["holy","Land","Israel","Jerusalem","Draft","Oct","CUV","scripture","keep","peace","king","temple"],"org":[]}};

@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["648f699bbc"]={"kw":{"zh":["九一一事件","美國","挪亞","敬畏","福音","接待客旅","天使","重擔","安息","世界","復活"],"en":["world","man","Rescorla","Job","Afghanistan","freedom","New York","Wikipedia","Tower","water","Paul","ministry"],"org":[]}};

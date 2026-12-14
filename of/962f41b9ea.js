@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["962f41b9ea"]={"kw":{"zh":["主禱文","馬太福音","馬太","福音","試探","耶穌","路加","希臘","降臨","禱告","完成","以色列"],"en":["the LORD","Lord","prayer","Matthew","Hebrew","worship","Father","heaven","Luke","Greek","Delitzsch","Jesus"],"org":[]}};

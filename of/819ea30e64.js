@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["819ea30e64"]={"kw":{"zh":["大埔宏福苑大火","香港","記念","鄰舍","福音","西羅亞","住在","耶路撒冷","建造","避難所","患難","生命"],"en":["Hong","Hong Kong","Kong","Wang","Court","fire","Tai","sin","Luke","world","Nov","Dec"],"org":[]}};

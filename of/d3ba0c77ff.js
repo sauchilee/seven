@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["d3ba0c77ff"]={"kw":{"zh":["西敏信條","揀選","聖經","永遠","基督","聖潔","創造","中保","祭司","身體","復活","自由"],"en":["Westminster","Confession","faith","scripture","church","God","Christ","resurrection","judgment","holy","Matt","Rom"],"org":[]}};

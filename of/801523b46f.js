@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["801523b46f"]={"kw":{"zh":["聽阿天使高聲唱","天使","聖徒","悔改","和好","重生","亞當","形像","成全","福音","約翰","復活"],"en":["Hark","Herald","Angels","Sing","Charles Wesley","Wesley","George Whitefield","God","flesh","John","Adam","image"],"org":[]}};

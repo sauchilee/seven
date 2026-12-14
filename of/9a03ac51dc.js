@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["9a03ac51dc"]={"kw":{"zh":["第三課","一次獻上","聖經","真理","耶穌","羔羊","永遠","贖罪","罪孽","以賽亞","傳統","十字架"],"en":["sacrifice","Lamb","God","Bible","cross","the LORD","the Lord's Supper","Lord","Christ","Jesus","sin","world"],"org":[]}};

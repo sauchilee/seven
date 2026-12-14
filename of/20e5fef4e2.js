@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["20e5fef4e2"]={"kw":{"zh":["第十課","福音","聖經","真理","十字架","赦免","復活","悔改","教會","以賽亞","亞伯拉罕","天使"],"en":["gospel","Christ","power","God","salvation","repentance","faith","truth","preach","of Christ","Rom","Acts"],"org":[]}};

@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["c9bd7c32c5"]={"kw":{"zh":["影片","舊清單","聖經真理","基督","生命"],"en":["Tube","Bible","Truths","God","revelation","gospel","Christ","teach","image","Jesus","Son","holy"],"org":[]}};

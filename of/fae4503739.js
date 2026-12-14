@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["fae4503739"]={"kw":{"zh":["交叉對照","基督","生命","聖經","創造","咒詛","形像","耶和華","安息","榮耀","知道","世界"],"en":["Cross","Cao","Ross","Bible","life","earth","scripture","God","Gen","faith","water","dust"],"org":[]}};

@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["6f88af433f"]={"kw":{"zh":["神的同在","從伊甸到新耶路撒","伊甸","新耶路撒冷","耶路撒冷","形像","咒詛","祝福","恢復","聖經","真理","聖靈"],"en":["God","Eden","Jerusalem","man","tabernacle","temple","flesh","church","Rev","Immanuel","preach","the LORD"],"org":[]}};

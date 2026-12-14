@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["898ebe7aba"]={"kw":{"zh":["教父時代","使徒","教會","自由","敘利亞","利亞","希臘","世界","以法蓮","希拉","樣式","奧古斯丁"],"en":["age","Fathers","church","freedom","Ambrose","Hymnody","Julian","holy","the LORD","Lord","earth","glory"],"org":[]}};

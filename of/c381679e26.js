@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["c381679e26"]={"kw":{"zh":["第五課","道成肉身","聖經","真理","永遠","聖靈","馬利亞","馬利","成了","後裔","大衛","使徒"],"en":["man","holy","Holy Spirit","spirit","Virgin","Mary","Bible","Son","God","eternal","salvation","truth"],"org":[]}};

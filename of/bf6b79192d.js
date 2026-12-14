@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["bf6b79192d"]={"kw":{"zh":["教會","教會論","聖徒","基督","基督的身體","身體","亞蘭","建造","見證","使徒","門徒","敬拜"],"en":["church","saints","holy","holy ones","the body of Christ","body","of Christ","Christ","Greek","BTB","Dan","LXX"],"org":[]}};

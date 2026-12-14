@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["e43d1b9bb7"]={"kw":{"zh":["熱浪","草稿","褻瀆","悔改","榮耀","法國","天使","門徒","賞賜","耶和華","鄰舍","憐憫"],"en":["Heat","Draft","CUV","ASV","name","God","power","glory","revelation","Chicago","will","door"],"org":[]}};

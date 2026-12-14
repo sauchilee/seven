@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["288287672e"]={"kw":{"zh":["影片","舊清單","原文研究","聖經"],"en":["Tube","Original","Languages","Hebrew","Biblical","testament","Aramaic","light","walk","prayer","Jonah","Israel"],"org":[]}};

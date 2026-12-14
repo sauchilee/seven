@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["f4e2c50bbb"]={"kw":{"zh":["萊茵蘭屠殺","草稿","猶太人","知道","十字架","耶和華","揀選","恩賜","肉體","基督","以色列","耶穌"],"en":["Rhineland","Jews","Draft","holy","CUV","glory","baptism","death","John","Bernard of Clairvaux","world","faith"],"org":[]}};

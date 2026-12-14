@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["ad669fa7a2"]={"kw":{"zh":["核心講座摘要","基督","生命","創造","聖經","咒詛"],"en":["Hugh","Ross","Core","earth","age","Debated","Adopted","way","church","Gist","God","life"],"org":[]}};

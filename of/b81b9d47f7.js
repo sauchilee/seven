@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["b81b9d47f7"]={"kw":{"zh":["第一誡","除了我以外","你不可有別的神","耶和華","敬畏","感謝","誡命","恩典","埃及","救贖","新約","偶像"],"en":["First","commandment","Other","Gods","Matt","God","the LORD","Lord","love","grace","heart","Jesus"],"org":[]}};

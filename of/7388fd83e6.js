@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["7388fd83e6"]={"kw":{"zh":["框架","從失落的樂園到恢","恢復","復的樂園","聖經","真理","啟示","見證","形像","咒詛","基督","聖所"],"en":["From","revelation","God","earth","man","Christ","Gen","the LORD","Lord","heaven","Rev","creation"],"org":[]}};

@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["f0866c570a"]={"kw":{"zh":["西敏大要理問答","榮耀","聖經","默示","生命","創造","天使","永遠","審判","恩典","中保","耶穌"],"en":["Westminster","Larger","Catechism","church","What","God","grace","prayer","man","Rom","sin","Mediator"],"org":[]}};

@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["58ad7f6c79"]={"kw":{"zh":["影片","舊清單","世界","世界宗教與哲學","亞伯拉罕","基督","猶太"],"en":["Tube","world","Religions","Philosophies","Nabeel Qureshi","Qureshi","Jesus","Christ","Muslim","witness","gospel","common"],"org":[]}};

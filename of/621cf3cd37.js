@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["621cf3cd37"]={"kw":{"zh":["主手所造萬象生靈","傳統","耶穌","聖徒","方言","讚美","英國","聖靈","降臨","感謝","創造","復活"],"en":["Creatures","God","king","glory","honour","wind","water","fire","earth","death","praise","creation"],"org":[]}};

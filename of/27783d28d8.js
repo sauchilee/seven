@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["27783d28d8"]={"kw":{"zh":["分道揚鑣","教會","教會與會堂在第一","二世紀怎樣分開","耶穌","猶太人","保羅","使徒","聖殿","巴柯","彌賽亞","尼西亞"],"en":["Parting","Ways","church","Synagogue","Separated","First","Second","Centuries","Acts","Jesus","temple","gospel"],"org":[]}};

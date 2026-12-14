@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["de0fc254e4"]={"kw":{"zh":["希臘文參考表","希臘","新約","完成","基督"],"en":["Greek","Milliman","Succinct","Outline","Basic","Biblical","Grammar","Mounce","His","clean","build","testament"],"org":[]}};

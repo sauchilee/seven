@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["fab24f2f7a"]={"kw":{"zh":["末世","末世與啟示錄","啟示","教導系列","草稿","預言","耶穌","基督","看見","首先的","永遠","陰間"],"en":["revelation","Draft","world","holy","China","CUV","hear","prophecy","keep","coming","Jesus","Israel"],"org":[]}};

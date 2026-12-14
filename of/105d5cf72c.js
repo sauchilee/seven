@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["105d5cf72c"]={"kw":{"zh":["蒲門華人基督教會","教會","信仰宣言","使徒","敬拜","彌賽亞"],"en":["faith","church","worship","God","salvation","coming","eternal","Father","Son","holy","Holy Spirit","spirit"],"org":[]}};

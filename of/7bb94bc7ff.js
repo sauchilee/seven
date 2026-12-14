@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["7bb94bc7ff"]={"kw":{"zh":["人工智能","盼望","盼望與危險","系列","草稿","知識","知道","形像","耶穌","耶和華","看見","基督"],"en":["Draft","China","revelation","Oct","CUV","Daniel","seal","knowledge","hope","world","Matthew","Hong Kong"],"org":[]}};

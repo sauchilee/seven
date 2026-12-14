@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["b58878dd5f"]={"kw":{"zh":["猶太人歷代與反猶","猶太人","主義","系列","以色列","羅馬","知道","聖殿","路德","基督","復活","教會"],"en":["Jews","Israel","Jewish","scripture","God","temple","Luther","world","life","fire","Jesus","blood"],"org":[]}};

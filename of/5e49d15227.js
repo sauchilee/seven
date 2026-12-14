@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["5e49d15227"]={"kw":{"zh":["猶太大屠殺","猶太","猶太人","以色列","記念","永遠","世界","潘霍華","知道","使徒","基督","良心"],"en":["Holocaust","Jews","Israel","world","will","name","faith","USHMM","Dietrich Bonhoeffer","grace","Europe","Wikipedia"],"org":[]}};

@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["268197becc"]={"kw":{"zh":["第二誡","不可為自己雕刻偶","偶像","敬拜","看見","形像","耶和華","忌邪的神","新約","基督","樣式","教會"],"en":["Second","commandment","Graven","image","KJV","Exod","worship","God","the LORD","Lord","way","Christ"],"org":[]}};

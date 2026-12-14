@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["80fa231441"]={"kw":{"zh":["第四課","與父同質","聖經","真理","耶穌","永遠","敬拜","耶和華","新約","首先的","尼西亞","禱告"],"en":["God","Father","Bible","KJV","Son","John","Jesus","Christ","eternal","worship","truth","Lord"],"org":[]}};

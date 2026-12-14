@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["5242a157c4"]={"kw":{"zh":["救恩","救恩論","安息","憐憫","恩典","悔改","復興","亞蘭","赦免","贖罪","救贖","和好"],"en":["salvation","covenant","mercy","grace","holy","faith","repentance","man","Hebrew","Greek","BTB","LXX"],"org":[]}};

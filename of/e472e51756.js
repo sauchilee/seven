@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["e472e51756"]={"kw":{"zh":["曹則賢","生命","生命為何是奇蹟","聖經","知道","創造","耶和華","氣息"],"en":["Cao","Zexian","life","of life","earth","water","Moon","light","Jordan","law","world","body"],"org":[]}};

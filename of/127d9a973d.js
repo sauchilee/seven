@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["127d9a973d"]={"kw":{"zh":["以東","以掃","雅各","以色列","律法","先知","預言","耶和華"],"en":["Edom","Esau","man","Gen","name","profane","law","Israel","David","Lord","Jacob","Amos"],"org":[]}};

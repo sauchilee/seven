@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["44a1f51980"]={"kw":{"zh":["土耳其","敘利亞地震","草稿","啟示","門徒","住在","猶太","平安","基督","安提阿","磐石","耶穌"],"en":["Turkey","Syria","Draft","Oct","CUV","scripture","man","Antioch","Paul","church","ground","offering"],"org":[]}};

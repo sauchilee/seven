@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["b59358aba4"]={"kw":{"zh":["天使","天使論","基路伯","撒拉弗","撒拉","天使長","米迦勒","天軍","加百列","神的眾子","服役的靈","活物"],"en":["Angels","angel","cherubim","seraphim","archangel","Michael","host","the LORD","Lord","Gabriel","sons of God","God"],"org":[]}};

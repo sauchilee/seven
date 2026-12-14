@@ -1,0 +1,1 @@
+window.OFS=window.OFS||{};OFS["dcddaa8d6e"]={"kw":{"zh":["西敏小要理問答","聖經","默示","創造","救贖","祭司","身體","復活","稱義","成聖","誡命","悔改"],"en":["Westminster","Shorter","Catechism","What","God","faith","repentance","prayer","man","Rom","sin","redemption"],"org":[]}};
