@@ -1,0 +1,1 @@
+LS.add({"d7c3d35a4c": {"solo": "s/d7c3d35a4c.js"}});
