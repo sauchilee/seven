@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" role="img" aria-label="Athens (Hellinikon): Rain and Temperature by Month">
+<rect width="700" height="430" fill="#ffffff"/>
+<text x="350.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雅典（埃利尼孔）每月的雨量和氣溫</text>
+<text x="350.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Athens (Hellinikon): Rain and Temperature by Month</text>
+<line x1="70" y1="340" x2="622" y2="340" stroke="#d9dde3"/>
+<text x="62.0" y="344.0" font-size="11" text-anchor="end" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">0</text>
+<line x1="70" y1="260" x2="622" y2="260" stroke="#d9dde3"/>
+<text x="62.0" y="264.0" font-size="11" text-anchor="end" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">20</text>
+<line x1="70" y1="180" x2="622" y2="180" stroke="#d9dde3"/>
+<text x="62.0" y="184.0" font-size="11" text-anchor="end" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">40</text>
+<line x1="70" y1="100" x2="622" y2="100" stroke="#d9dde3"/>
+<text x="62.0" y="104.0" font-size="11" text-anchor="end" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">60</text>
+<text x="630.0" y="264.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">10°C</text>
+<text x="630.0" y="184.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">20°C</text>
+<text x="630.0" y="104.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">30°C</text>
+<rect x="76" y="152.8" width="32" height="187.2" fill="#1d4e89"/>
+<text x="92.0" y="146.8" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">46.8</text>
+<text x="92.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">一月</text>
+<text x="92.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">J</text>
+<rect x="122" y="182.0" width="32" height="158.0" fill="#1d4e89"/>
+<text x="138.0" y="176.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">39.5</text>
+<text x="138.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">二月</text>
+<text x="138.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">F</text>
+<rect x="168" y="179.6" width="32" height="160.4" fill="#1d4e89"/>
+<text x="184.0" y="173.6" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">40.1</text>
+<text x="184.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">三月</text>
+<text x="184.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">M</text>
+<rect x="214" y="242.0" width="32" height="98.0" fill="#1d4e89"/>
+<text x="230.0" y="236.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">24.5</text>
+<text x="230.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">四月</text>
+<text x="230.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">A</text>
+<rect x="260" y="284.4" width="32" height="55.6" fill="#1d4e89"/>
+<text x="276.0" y="278.4" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">13.9</text>
+<text x="276.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">五月</text>
+<text x="276.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">M</text>
+<rect x="306" y="311.6" width="32" height="28.4" fill="#1d4e89"/>
+<text x="322.0" y="305.6" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">7.1</text>
+<text x="322.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">六月</text>
+<text x="322.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">J</text>
+<rect x="352" y="317.2" width="32" height="22.8" fill="#1d4e89"/>
+<text x="368.0" y="311.2" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">5.7</text>
+<text x="368.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">七月</text>
+<text x="368.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">J</text>
+<rect x="398" y="317.2" width="32" height="22.8" fill="#1d4e89"/>
+<text x="414.0" y="311.2" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">5.7</text>
+<text x="414.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">八月</text>
+<text x="414.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">A</text>
+<rect x="444" y="284.8" width="32" height="55.2" fill="#1d4e89"/>
+<text x="460.0" y="278.8" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">13.8</text>
+<text x="460.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">九月</text>
+<text x="460.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">S</text>
+<rect x="490" y="162.0" width="32" height="178.0" fill="#1d4e89"/>
+<text x="506.0" y="156.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">44.5</text>
+<text x="506.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">十月</text>
+<text x="506.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">O</text>
+<rect x="536" y="112.8" width="32" height="227.2" fill="#1d4e89"/>
+<text x="552.0" y="106.8" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">56.8</text>
+<text x="552.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">十一月</text>
+<text x="552.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">N</text>
+<rect x="582" y="94.8" width="32" height="245.2" fill="#1d4e89"/>
+<text x="598.0" y="88.8" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">61.3</text>
+<text x="598.0" y="358.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">十二月</text>
+<text x="598.0" y="374.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">D</text>
+<polyline points="92,257 138,254 184,242 230,214 276,178 322,141 368,118 414,118 460,147 506,183 552,216 598,243" fill="none" stroke="#9b2226" stroke-width="2.5"/>
+<text x="70.0" y="72.0" font-size="12" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雨量 rain (mm) 藍柱 blue bars</text>
+<text x="622.0" y="72.0" font-size="12" text-anchor="end" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">氣溫 temperature 紅線 red line</text>
+<text x="350.0" y="400.0" font-size="12" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雅典埃利尼孔測站 1955-2019，全年約 370 毫米；測站在哥林多以東約 76 公里</text>
+<text x="350.0" y="418.0" font-size="12" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Athens Hellinikon station 1955-2019, about 370 mm a year; the station lies about 76 km east of Corinth</text>
+</svg>

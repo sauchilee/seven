@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-label="Corinth between Two Gulfs">
+<rect width="760" height="560" fill="#ffffff"/>
+<text x="380.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">兩個海灣之間的哥林多</text>
+<text x="380.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Corinth between Two Gulfs</text>
+<rect x="30" y="66" width="700" height="390" fill="#f3ead7"/>
+<polygon points="30,66 192,66 224,157 213,228 138,235 30,203" fill="#cfe3f3"/>
+<polygon points="240,456 240,287 299,242 488,248 579,235 655,261 730,326 730,456" fill="#cfe3f3"/>
+<text x="94.6" y="131.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">哥林多灣 Gulf of Corinth</text>
+<text x="460.8" y="378.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">撒羅尼灣 Saronic Gulf</text>
+<text x="272.3" y="170.0" font-size="13" text-anchor="start" fill="#1e4d38" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">地峽 the Isthmus</text>
+<line x1="179.6" y1="257.1" x2="241.8" y2="271.0" stroke="#7a5200" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="210.7" y="286.1" font-size="12" text-anchor="middle" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">約 10 公里 about 10 km</text>
+<circle cx="179.6" cy="257.1" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="169.6" y="251.1" font-size="14" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">哥林多 Corinth</text>
+<circle cx="241.8" cy="271.0" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="251.8" y="289.0" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">堅革哩 Cenchreae</text>
+<circle cx="640.2" cy="206.9" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="650.2" y="198.9" font-size="14" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雅典 Athens</text>
+<text x="40.0" y="484.0" font-size="12" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">● 持有座標的地點 places with held coordinates</text>
+<text x="40.0" y="506.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">海岸線為示意 coastlines schematic</text>
+<text x="40.0" y="528.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">沒有畫點（沒有持有座標）no point (no held coordinates): 利奇翁 Lechaeum · 哥林多衛城 Acrocorinth · 地峽運動場 Isthmia · 運河 the canal</text>
+</svg>

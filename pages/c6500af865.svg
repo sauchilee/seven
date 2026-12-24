@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="A Timeline of the Three Cities of Macedonia">
+<rect width="900" height="500" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">馬其頓三城的年代線</text>
+<text x="450.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">A Timeline of the Three Cities of Macedonia</text>
+<line x1="150" y1="80" x2="150" y2="430" stroke="#3e4c59" stroke-width="2"/>
+<circle cx="150" cy="80" r="7" fill="#9b2226"/>
+<text x="135.0" y="78.0" font-size="13" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">約前 315</text>
+<text x="135.0" y="93.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">c. 315 BC</text>
+<text x="168.0" y="78.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">卡山得擴建帖撒羅尼迦，以妻子的名字命名</text>
+<text x="168.0" y="93.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Cassander enlarges Thessalonica, names it after his wife</text>
+<circle cx="150" cy="130" r="7" fill="#9b2226"/>
+<text x="135.0" y="128.0" font-size="13" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">前 168</text>
+<text x="135.0" y="143.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">168 BC</text>
+<text x="168.0" y="128.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">彼得那之戰後，羅馬把馬其頓分成四區</text>
+<text x="168.0" y="143.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">After Pydna, Rome divides Macedonia into four regions</text>
+<circle cx="150" cy="180" r="7" fill="#9b2226"/>
+<text x="135.0" y="178.0" font-size="13" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">前 58</text>
+<text x="135.0" y="193.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">58 BC</text>
+<text x="168.0" y="178.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">西塞羅流亡，大半時間住在帖撒羅尼迦</text>
+<text x="168.0" y="193.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Cicero spends most of his exile in Thessalonica</text>
+<circle cx="150" cy="230" r="7" fill="#9b2226"/>
+<text x="135.0" y="228.0" font-size="13" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">前 42</text>
+<text x="135.0" y="243.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">42 BC</text>
+<text x="168.0" y="228.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">腓立比之戰；腓立比成為羅馬殖民地</text>
+<text x="168.0" y="243.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The battle of Philippi; Philippi made a Roman colony</text>
+<circle cx="150" cy="280" r="7" fill="#9b2226"/>
+<text x="135.0" y="278.0" font-size="13" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">前 31</text>
+<text x="135.0" y="293.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">31 BC</text>
+<text x="168.0" y="278.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞克興之戰後，殖民地加強並改名</text>
+<text x="168.0" y="293.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">After Actium the colony is reinforced and renamed</text>
+<circle cx="150" cy="330" r="7" fill="#1d4e89"/>
+<text x="135.0" y="328.0" font-size="13" text-anchor="end" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 16-17</text>
+<text x="135.0" y="343.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Acts 16-17</text>
+<text x="168.0" y="328.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">保羅、西拉、提摩太到三城（不另定年份）</text>
+<text x="168.0" y="343.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Paul, Silas and Timothy in the three cities (no year set)</text>
+<circle cx="150" cy="380" r="7" fill="#1d4e89"/>
+<text x="135.0" y="378.0" font-size="13" text-anchor="end" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 20:1-6</text>
+<text x="135.0" y="393.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Acts 20:1-6</text>
+<text x="168.0" y="378.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">保羅再經馬其頓，從腓立比啟航</text>
+<text x="168.0" y="393.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Paul passes through Macedonia again, sails from Philippi</text>
+<circle cx="150" cy="430" r="7" fill="#9b2226"/>
+<text x="135.0" y="428.0" font-size="13" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">1373-74</text>
+<text x="135.0" y="443.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">AD 1373-74</text>
+<text x="168.0" y="428.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">庇哩亞被土耳其人攻取</text>
+<text x="168.0" y="443.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Berea taken by the Turks</text>
+<text x="30.0" y="470.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">紅點＝ISBE 1915 所給的年份；藍點＝聖經的記載，不另定年份。</text>
+<text x="30.0" y="486.0" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Red = years as ISBE 1915 gives them; blue = the Bible's record, no year set.</text>
+</svg>

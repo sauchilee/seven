@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="A Timeline of Corinth">
+<rect width="720" height="470" fill="#ffffff"/>
+<text x="360.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">哥林多的時間線</text>
+<text x="360.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">A Timeline of Corinth</text>
+<line x1="130" y1="92" x2="130" y2="392" stroke="#3e4c59" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="130" cy="92" r="7" fill="#7a5200"/>
+<text x="112.0" y="96.0" font-size="13" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">146 BC</text>
+<text x="150.0" y="90.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">穆米烏斯毀滅哥林多（ISBE）</text>
+<text x="150.0" y="108.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Mummius destroys Corinth</text>
+<circle cx="130" cy="142" r="7" fill="#7a5200"/>
+<text x="112.0" y="146.0" font-size="13" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">46 BC</text>
+<text x="150.0" y="140.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">凱撒重建，成為羅馬殖民地（ISBE）</text>
+<text x="150.0" y="158.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Caesar restores it as a Roman colony</text>
+<circle cx="130" cy="192" r="7" fill="#7a5200"/>
+<text x="112.0" y="196.0" font-size="13" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">AD 44</text>
+<text x="150.0" y="190.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞該亞再成為方伯（總督）省（ISBE）</text>
+<text x="150.0" y="208.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Achaia again a proconsul's province</text>
+<circle cx="130" cy="242" r="7" fill="#1d4e89"/>
+<text x="112.0" y="246.0" font-size="13" text-anchor="end" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">一年零六個月</text>
+<text x="150.0" y="240.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">保羅在哥林多教導（徒 18:11 Acts 18:11）</text>
+<text x="150.0" y="258.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Paul teaches in Corinth a year and a half</text>
+<circle cx="130" cy="292" r="7" fill="#7a5200"/>
+<text x="112.0" y="296.0" font-size="13" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">AD 51/52</text>
+<text x="150.0" y="290.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">迦流作亞該亞方伯（ISBE; BiblePlaces）</text>
+<text x="150.0" y="308.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Gallio proconsul of Achaia</text>
+<circle cx="130" cy="342" r="7" fill="#7a5200"/>
+<text x="112.0" y="346.0" font-size="13" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">AD 56-58</text>
+<text x="150.0" y="340.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">保羅再到希臘三個月（徒 20:2-3 Acts 20:2-3; ISBE）</text>
+<text x="150.0" y="358.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Paul in Greece again three months</text>
+<circle cx="130" cy="392" r="7" fill="#9b2226"/>
+<text x="112.0" y="396.0" font-size="13" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">1929</text>
+<text x="150.0" y="390.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">以拉都的石刻被發現（BiblePlaces）</text>
+<text x="150.0" y="408.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The Erastus inscription found</text>
+<text x="360.0" y="450.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">年份照所引資料所給的；藍點是聖經記的時間，不是年份 years as each source gives them; the blue point is Scripture's span, not a year</text>
+</svg>
