@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 535" width="960" height="535" font-family="Calibri, Carlito, 'Segoe UI', Arial, 'PingFang TC', 'Noto Sans TC', sans-serif" role="img"><title>Beyond the Jordan: verses by book</title><rect width="960" height="535" fill="#fbf8f1"/><text x="460.0" y="30.0" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">「約但河外」：同時有「另一邊」和「約但河」的經文節數，按書卷</text>
+<text x="460.0" y="52.0" font-size="13.5" text-anchor="middle" fill="#555555" font-weight="normal">"Beyond the Jordan": Verses Holding Both "Beyond" and "Jordan", by Book</text>
+<text x="250.0" y="100.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">約書亞記 Josh</text>
+<rect x="262" y="84" width="560" height="22" fill="#7a4f00"/>
+<text x="830.0" y="100.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">20</text>
+<text x="250.0" y="133.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">申命記 Deut</text>
+<rect x="262" y="117" width="280" height="22" fill="#7a4f00"/>
+<text x="550.0" y="133.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">10</text>
+<text x="250.0" y="166.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">民數記 Num</text>
+<rect x="262" y="150" width="140" height="22" fill="#7a4f00"/>
+<text x="410.0" y="166.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">5</text>
+<text x="250.0" y="199.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">士師記 Judg</text>
+<rect x="262" y="183" width="84" height="22" fill="#7a4f00"/>
+<text x="354.0" y="199.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">3</text>
+<text x="250.0" y="232.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">歷代志上 1 Chr</text>
+<rect x="262" y="216" width="84" height="22" fill="#7a4f00"/>
+<text x="354.0" y="232.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">3</text>
+<text x="250.0" y="265.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">創世記 Gen</text>
+<rect x="262" y="249" width="56" height="22" fill="#7a4f00"/>
+<text x="326.0" y="265.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">2</text>
+<text x="250.0" y="298.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">撒母耳記上 1 Sam</text>
+<rect x="262" y="282" width="28" height="22" fill="#7a4f00"/>
+<text x="298.0" y="298.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">1</text>
+<text x="250.0" y="331.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">以賽亞書 Isa</text>
+<rect x="262" y="315" width="28" height="22" fill="#7a4f00"/>
+<text x="298.0" y="331.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">1</text>
+<text x="250.0" y="364.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">馬太福音 Matt</text>
+<rect x="262" y="348" width="84" height="22" fill="#1f4e79"/>
+<text x="354.0" y="364.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">3</text>
+<text x="250.0" y="397.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">馬可福音 Mark</text>
+<rect x="262" y="381" width="56" height="22" fill="#1f4e79"/>
+<text x="326.0" y="397.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">2</text>
+<text x="250.0" y="430.0" font-size="13" text-anchor="end" fill="#1d1d1d" font-weight="normal">約翰福音 John</text>
+<rect x="262" y="414" width="84" height="22" fill="#1f4e79"/>
+<text x="354.0" y="430.0" font-size="13" text-anchor="start" fill="#1d1d1d" font-weight="bold">3</text>
+<text x="480.0" y="463.0" font-size="12.5" text-anchor="middle" fill="#1d1d1d" font-weight="normal">舊約 45 節（金色），新約 8 節（藍色）。約書亞記和申命記最多：這是過河那段時候的書。</text>
+<text x="480.0" y="481.0" font-size="11.5" text-anchor="middle" fill="#555555" font-weight="normal">Old Testament 45 verses (gold), New Testament 8 (blue). Joshua and Deuteronomy lead: the books of the crossing.</text>
+<text x="480.0" y="503.0" font-size="11.5" text-anchor="middle" fill="#555555" font-weight="normal">用工具從 BHSA 和 OpenGNT 數出（H5676 + H3383；G4008 + G2446）。</text>
+<text x="480.0" y="519.0" font-size="11" text-anchor="middle" fill="#555555" font-weight="normal">Counted by tool from BHSA and OpenGNT (H5676 + H3383; G4008 + G2446).</text></svg>

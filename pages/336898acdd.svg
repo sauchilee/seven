@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 700" width="920" height="700" font-family="Calibri, Carlito, 'Segoe UI', Arial, 'PingFang TC', 'Noto Sans TC', sans-serif" role="img"><title>Lebanon: a sketch map of Bible places</title><rect width="920" height="700" fill="#fbf8f1"/><text x="460.0" y="30.0" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">黎巴嫩：聖經地名的示意地圖</text>
+<text x="460.0" y="52.0" font-size="13.5" text-anchor="middle" fill="#555555" font-weight="normal">Lebanon: a Sketch Map of Bible Places</text>
+<rect x="70" y="80" width="409" height="580" fill="#f7f3e8" stroke="#555555" stroke-width="1"/>
+<line x1="94.0" y1="80" x2="94.0" y2="660" stroke="#cccccc" stroke-width="0.8"/>
+<text x="94.0" y="676.0" font-size="10.5" text-anchor="middle" fill="#555555" font-weight="normal">35.0°E</text>
+<line x1="214.2" y1="80" x2="214.2" y2="660" stroke="#cccccc" stroke-width="0.8"/>
+<text x="214.2" y="676.0" font-size="10.5" text-anchor="middle" fill="#555555" font-weight="normal">35.5°E</text>
+<line x1="334.5" y1="80" x2="334.5" y2="660" stroke="#cccccc" stroke-width="0.8"/>
+<text x="334.5" y="676.0" font-size="10.5" text-anchor="middle" fill="#555555" font-weight="normal">36.0°E</text>
+<line x1="454.7" y1="80" x2="454.7" y2="660" stroke="#cccccc" stroke-width="0.8"/>
+<text x="454.7" y="676.0" font-size="10.5" text-anchor="middle" fill="#555555" font-weight="normal">36.5°E</text>
+<line x1="70" y1="660.0" x2="478.7" y2="660.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="64.0" y="664.0" font-size="10.5" text-anchor="end" fill="#555555" font-weight="normal">33.0°N</text>
+<line x1="70" y1="515.0" x2="478.7" y2="515.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="64.0" y="519.0" font-size="10.5" text-anchor="end" fill="#555555" font-weight="normal">33.5°N</text>
+<line x1="70" y1="370.0" x2="478.7" y2="370.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="64.0" y="374.0" font-size="10.5" text-anchor="end" fill="#555555" font-weight="normal">34.0°N</text>
+<line x1="70" y1="225.0" x2="478.7" y2="225.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="64.0" y="229.0" font-size="10.5" text-anchor="end" fill="#555555" font-weight="normal">34.5°N</text>
+<line x1="70" y1="80.0" x2="478.7" y2="80.0" stroke="#cccccc" stroke-width="0.8"/>
+<text x="64.0" y="84.0" font-size="10.5" text-anchor="end" fill="#555555" font-weight="normal">35.0°N</text>
+<text x="98.8" y="239.5" font-size="15" text-anchor="middle" fill="#1f4e79" font-weight="bold">地中海</text>
+<text x="98.8" y="256.5" font-size="12" text-anchor="middle" fill="#1f4e79" font-weight="normal">the Sea</text>
+<text x="329.6" y="268.5" font-size="15" text-anchor="middle" fill="#2e5e36" font-weight="bold">黎巴嫩山脈</text>
+<text x="329.6" y="284.5" font-size="11.5" text-anchor="middle" fill="#2e5e36" font-weight="normal">the Lebanon range</text>
+<text x="377.7" y="384.5" font-size="15" text-anchor="middle" fill="#7a4f00" font-weight="bold">貝卡谷</text>
+<text x="377.7" y="400.5" font-size="11.5" text-anchor="middle" fill="#7a4f00" font-weight="normal">the Beqaa</text>
+<text x="442.6" y="312.0" font-size="15" text-anchor="middle" fill="#5a3d1e" font-weight="bold">前黎巴嫩山</text>
+<text x="442.6" y="328.0" font-size="11.5" text-anchor="middle" fill="#5a3d1e" font-weight="normal">Anti-Lebanon</text>
+<circle cx="140.3" cy="580.0" r="4.5" fill="#8b0000"/>
+<text x="132.3" y="584.0" font-size="11.5" text-anchor="end" fill="#1d1d1d" font-weight="normal">推羅 Tyre</text>
+<circle cx="182.1" cy="496.7" r="4.5" fill="#8b0000"/>
+<text x="174.1" y="500.7" font-size="11.5" text-anchor="end" fill="#1d1d1d" font-weight="normal">西頓 Sidon</text>
+<circle cx="166.2" cy="534.3" r="4.5" fill="#8b0000"/>
+<text x="158.2" y="538.3" font-size="11.5" text-anchor="end" fill="#1d1d1d" font-weight="normal">撒勒法 Zarephath</text>
+<circle cx="249.4" cy="335.5" r="4.5" fill="#8b0000"/>
+<text x="241.4" y="339.5" font-size="11.5" text-anchor="end" fill="#1d1d1d" font-weight="normal">迦巴勒 Gebal (Byblos)</text>
+<circle cx="300.4" cy="121.7" r="4.5" fill="#8b0000"/>
+<text x="292.4" y="125.7" font-size="11.5" text-anchor="end" fill="#1d1d1d" font-weight="normal">亞發 Arvad</text>
+<circle cx="300.1" cy="539.3" r="4.5" fill="#8b0000"/>
+<text x="308.1" y="543.3" font-size="11.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">黑門 Hermon</text>
+<circle cx="409.8" cy="509.4" r="4.5" fill="#8b0000"/>
+<text x="417.8" y="513.4" font-size="11.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">大馬色 Damascus</text>
+<circle cx="250.9" cy="587.9" r="4.5" fill="#8b0000"/>
+<text x="258.9" y="591.9" font-size="11.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">但 Dan</text>
+<circle cx="388.5" cy="501.9" r="4.5" fill="#8b0000"/>
+<text x="396.5" y="505.9" font-size="11.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">亞罷拿河 Abana</text>
+<rect x="509" y="80" width="391" height="250" fill="#eef3ea"/>
+<text x="520.7" y="106.0" font-size="13" text-anchor="start" fill="#2e5e36" font-weight="bold">沒有存座標的地方（不畫點）</text>
+<text x="520.7" y="126.0" font-size="11.5" text-anchor="start" fill="#2e5e36" font-weight="normal">Places with no coordinates held (no dot)</text>
+<text x="520.7" y="160.0" font-size="12.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">貝魯特：海岸中段</text>
+<text x="520.7" y="177.0" font-size="11" text-anchor="start" fill="#555555" font-weight="normal">Beirut: the middle of the coast</text>
+<text x="520.7" y="200.0" font-size="12.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">的黎波里：北部海岸</text>
+<text x="520.7" y="217.0" font-size="11" text-anchor="start" fill="#555555" font-weight="normal">Tripoli: the northern coast</text>
+<text x="520.7" y="240.0" font-size="12.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">巴勒貝克：貝卡谷北部</text>
+<text x="520.7" y="257.0" font-size="11" text-anchor="start" fill="#555555" font-weight="normal">Baalbek: the northern Beqaa</text>
+<text x="520.7" y="280.0" font-size="12.5" text-anchor="start" fill="#1d1d1d" font-weight="normal">香柏樹林與加地沙谷：卜舍里</text>
+<text x="520.7" y="297.0" font-size="11" text-anchor="start" fill="#555555" font-weight="normal">the Cedars and Qadisha: Bsharri</text>
+<text x="520.7" y="370.0" font-size="12" text-anchor="start" fill="#8b0000" font-weight="bold">紅點：聖經地名（座標取自所存資料）</text>
+<text x="520.7" y="390.0" font-size="11" text-anchor="start" fill="#8b0000" font-weight="normal">Red dots: Bible places (held coordinates)</text>
+<text x="520.7" y="420.0" font-size="12" text-anchor="start" fill="#555555" font-weight="normal">山脈與谷地的名字只示意。</text>
+<text x="520.7" y="440.0" font-size="11" text-anchor="start" fill="#555555" font-weight="normal">Range and valley names by sketch only.</text></svg>
