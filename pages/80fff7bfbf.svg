@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" width="920" height="640" font-family="Calibri, Carlito, 'Segoe UI', Arial, 'PingFang TC', 'Noto Sans TC', sans-serif" role="img"><title>Cross-section east from the Dead Sea</title><rect width="920" height="640" fill="#fbf8f1"/><text x="460.0" y="30.0" font-size="17" text-anchor="middle" fill="#1d1d1d" font-weight="bold">從死海向東的一個剖面（高度示意，水平不按比例）</text>
+<text x="460.0" y="52.0" font-size="13.5" text-anchor="middle" fill="#555555" font-weight="normal">One Cross-Section East from the Dead Sea (heights drawn to scale, distances not)</text>
+<path d="M60 525 L160 525 L200 351 L300 351 L340 173 L560 173 L700 192 L860 210 L860 520 L60 520 Z" fill="#f4efe2" stroke="#5a3d1e" stroke-width="2"/>
+<line x1="40" y1="420" x2="880" y2="420" stroke="#1f4e79" stroke-dasharray="6 4"/>
+<text x="870.0" y="414.0" font-size="11.5" text-anchor="end" fill="#1f4e79" font-weight="normal">海平面 0 m sea level</text>
+<rect x="60" y="525" width="100" height="10" fill="#1f4e79"/>
+<text x="110.0" y="547.0" font-size="12.5" text-anchor="middle" fill="#1d1d1d" font-weight="bold">裂谷底：古爾薩菲氣象站 −350 m</text>
+<text x="110.0" y="564.0" font-size="11" text-anchor="middle" fill="#555555" font-weight="normal">rift floor: Ghor Safi station −350 m (NOAA)</text>
+<text x="250.0" y="305.0" font-size="12.5" text-anchor="middle" fill="#1d1d1d" font-weight="bold">較低的台地 500-1,000 ft（約150-300 m）</text>
+<text x="250.0" y="322.0" font-size="11" text-anchor="middle" fill="#555555" font-weight="normal">lower shelf 500-1,000 ft (about 150-300 m) (ISBE)</text>
+<text x="450.0" y="127.1" font-size="12.5" text-anchor="middle" fill="#1d1d1d" font-weight="bold">摩押高原約 2,700 ft（約820 m）</text>
+<text x="450.0" y="144.1" font-size="11" text-anchor="middle" fill="#555555" font-weight="normal">Moab plateau about 2,700 ft (about 820 m) (ISBE)</text>
+<text x="760.0" y="146.0" font-size="12.5" text-anchor="middle" fill="#1d1d1d" font-weight="bold">緩緩向東，降到曠野</text>
+<text x="760.0" y="163.0" font-size="11" text-anchor="middle" fill="#555555" font-weight="normal">a gentle slope east to the desert</text>
+<text x="320.0" y="470.0" font-size="12.5" text-anchor="start" fill="#8b0000" font-weight="bold">陡坡：西邊很陡 the steep wall on the west</text>
+<text x="60.0" y="560.0" font-size="12" text-anchor="start" fill="#1d1d1d" font-weight="normal">別處的高度：巴珊高原平均約 1,500 ft（約460 m，ISBE）；馬夫拉格氣象站 683 m；馬安氣象站 1,069 m（NOAA）。</text>
+<text x="60.0" y="578.0" font-size="11" text-anchor="start" fill="#555555" font-weight="normal">Other heights: the Bashan plateau averages about 1,500 ft (about 460 m, ISBE); Mafraq station 683 m; Ma'an station 1,069 m (NOAA).</text>
+<text x="60.0" y="600.0" font-size="12" text-anchor="start" fill="#1d1d1d" font-weight="normal">英尺換成米由燈臺計算（1 ft = 0.3048 m），取約數。</text>
+<text x="60.0" y="618.0" font-size="11" text-anchor="start" fill="#555555" font-weight="normal">Feet turned into metres by the Lampstand (1 ft = 0.3048 m), rounded.</text></svg>
