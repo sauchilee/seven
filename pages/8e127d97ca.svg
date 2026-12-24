@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 820" width="640" height="820" role="img" aria-label="The Cities of Egypt">
+<rect width="640" height="820" fill="#ffffff"/>
+<text x="320.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">埃及的城</text>
+<text x="320.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The Cities of Egypt</text>
+<rect x="40" y="70" width="560" height="690" fill="#f3ead7"/>
+<polygon points="40,70 600,70 600,139 454,134 381,109 283,104 210,114 150,139 40,164" fill="#cfe3f3"/>
+<text x="307.8" y="87.7" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">地中海 Mediterranean Sea</text>
+<polyline points="509,750 482,685 405,592 271,494 271,376 310,272 313,242" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<line x1="313" y1="242" x2="210" y2="114" stroke="#1d4e89" stroke-width="2"/>
+<line x1="313" y1="242" x2="381" y2="109" stroke="#1d4e89" stroke-width="2"/>
+<text x="350.4" y="464.3" font-size="12" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">尼羅河 Nile（示意 schematic）</text>
+<text x="228.7" y="183.4" font-size="13" text-anchor="middle" fill="#1e4d38" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">三角洲 Delta</text>
+<text x="283.5" y="562.9" font-size="12" text-anchor="middle" fill="#1e4d38" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">上埃及（巴忒羅）Upper Egypt (Pathros)</text>
+<circle cx="314.4" cy="272.1" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="306.4" y="276.1" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">挪弗 Memphis</text>
+<circle cx="391.1" cy="161.2" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="383.1" y="165.2" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">瑣安 Zoan (San, Tanis)</text>
+<circle cx="426.1" cy="172.5" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="434.1" y="190.5" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">答比匿 Tahpanhes</text>
+<circle cx="156.5" cy="136.3" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="164.5" y="140.3" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞歷山大 Alexandria</text>
+<circle cx="482.1" cy="684.6" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="474.1" y="688.6" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">挪亞們 Thebes (No-Amon)</text>
+<circle cx="324.7" cy="246.6" r="6" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="332.7" y="240.6" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">安城 On (Heliopolis)</text>
+<rect x="308.9" y="247.4" width="10" height="10" fill="none" stroke="#1f2933" stroke-width="2"/>
+<text x="322.9" y="268.4" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">今天的開羅 Cairo today</text>
+<text x="52.0" y="640.0" font-size="12" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">● 持有座標的古城 ancient city, held coordinates</text>
+<text x="52.0" y="660.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">□ 今天的城市 a city of today</text>
+<text x="52.0" y="680.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">沒有畫點（地點未知）no point (site unknown):</text>
+<text x="52.0" y="700.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">蘭塞 Rameses · 比東 Pithom · 密奪 Migdol</text>
+</svg>

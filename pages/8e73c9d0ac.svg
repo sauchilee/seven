@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="The Capitals of Persia and the Road Home">
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">波斯的京城與回家的路</text>
+<text x="450.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The Capitals of Persia and the Road Home</text>
+<rect x="60" y="80" width="800" height="420" fill="#f3ead7" stroke="#3e4c59"/>
+<line x1="60.0" y1="80" x2="60.0" y2="500" stroke="#d9cdb4"/>
+<text x="60.0" y="516.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">34°E</text>
+<line x1="220.0" y1="80" x2="220.0" y2="500" stroke="#d9cdb4"/>
+<text x="220.0" y="516.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">38°E</text>
+<line x1="380.0" y1="80" x2="380.0" y2="500" stroke="#d9cdb4"/>
+<text x="380.0" y="516.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">42°E</text>
+<line x1="540.0" y1="80" x2="540.0" y2="500" stroke="#d9cdb4"/>
+<text x="540.0" y="516.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">46°E</text>
+<line x1="700.0" y1="80" x2="700.0" y2="500" stroke="#d9cdb4"/>
+<text x="700.0" y="516.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">50°E</text>
+<line x1="860.0" y1="80" x2="860.0" y2="500" stroke="#d9cdb4"/>
+<text x="860.0" y="516.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">54°E</text>
+<line x1="60" y1="500.0" x2="860" y2="500.0" stroke="#d9cdb4"/>
+<text x="54.0" y="504.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">28°N</text>
+<line x1="60" y1="395.0" x2="860" y2="395.0" stroke="#d9cdb4"/>
+<text x="54.0" y="399.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">30°N</text>
+<line x1="60" y1="290.0" x2="860" y2="290.0" stroke="#d9cdb4"/>
+<text x="54.0" y="294.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">32°N</text>
+<line x1="60" y1="185.0" x2="860" y2="185.0" stroke="#d9cdb4"/>
+<text x="54.0" y="189.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">34°N</text>
+<line x1="60" y1="80.0" x2="860" y2="80.0" stroke="#d9cdb4"/>
+<text x="54.0" y="84.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">36°N</text>
+<line x1="109.4" y1="301.7" x2="476.8" y2="261.8" stroke="#9b2226" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="293.1" y="273.8" font-size="12" text-anchor="middle" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">869 km</text>
+<line x1="476.8" y1="261.8" x2="640.6" y2="143.1" stroke="#9b2226" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="558.7" y="194.5" font-size="12" text-anchor="middle" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">455 km</text>
+<line x1="476.8" y1="261.8" x2="630.3" y2="280.1" stroke="#9b2226" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="553.6" y="263.0" font-size="12" text-anchor="middle" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">362 km</text>
+<line x1="640.6" y1="143.1" x2="815.6" y2="398.4" stroke="#9b2226" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="728.1" y="262.8" font-size="12" text-anchor="middle" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">679 km</text>
+<circle cx="815.6" cy="398.4" r="6" fill="#1d4e89"/>
+<text x="827.6" y="409.4" font-size="13" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">波斯波利斯</text>
+<text x="827.6" y="424.4" font-size="12" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Persepolis</text>
+<circle cx="826.7" cy="384.8" r="6" fill="#1d4e89"/>
+<text x="838.7" y="369.8" font-size="13" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">帕薩爾加德</text>
+<text x="838.7" y="384.8" font-size="12" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Pasargadae</text>
+<circle cx="597.5" cy="164.6" r="6" fill="#1f2933"/>
+<text x="585.5" y="161.6" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">貝希斯敦</text>
+<text x="585.5" y="176.6" font-size="12" text-anchor="end" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Behistun</text>
+<circle cx="640.6" cy="143.1" r="6" fill="#1d4e89"/>
+<text x="652.6" y="126.1" font-size="13" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞馬他（哈馬丹）</text>
+<text x="652.6" y="141.1" font-size="12" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ecbatana (Hamadan)</text>
+<circle cx="476.8" cy="261.8" r="6" fill="#1f2933"/>
+<text x="464.8" y="272.8" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">巴比倫</text>
+<text x="464.8" y="287.8" font-size="12" text-anchor="end" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Babylon</text>
+<circle cx="109.4" cy="301.7" r="6" fill="#1f2933"/>
+<text x="121.4" y="312.7" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">耶路撒冷</text>
+<text x="121.4" y="327.7" font-size="12" text-anchor="start" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Jerusalem</text>
+<circle cx="630.3" cy="280.1" r="6" fill="#1d4e89"/>
+<text x="642.3" y="291.1" font-size="13" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">書珊（舒什）</text>
+<text x="642.3" y="306.1" font-size="12" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Susa (Shush)</text>
+<circle cx="801.3" cy="419.5" r="4" fill="#3e4c59"/>
+<text x="789.3" y="430.5" font-size="13" text-anchor="end" fill="#3e4c59" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">設拉子</text>
+<text x="789.3" y="445.5" font-size="12" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Shiraz</text>
+<rect x="80" y="420" width="300" height="46" fill="#ffffff" stroke="#6b2c5c"/>
+<text x="90.0" y="440.0" font-size="13" text-anchor="start" fill="#6b2c5c" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">書珊在以攔省，烏萊河邊（但 8:2）</text>
+<text x="90.0" y="458.0" font-size="12" text-anchor="start" fill="#6b2c5c" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Susa lay in Elam, by the Ulai (Dan 8:2)</text>
+<text x="66.0" y="540.0" font-size="12" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">紅虛線 = 直線距離（燈臺以大圓公式計算），不是道路 · red dashes = straight-line distances computed by the Lampstand, not roads</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-label="Eastern Anatolia: the Highland, the Taurus and the Headwaters">
+<rect width="900" height="640" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">安納托利亞東部：高原、托魯斯山與兩河源頭</text>
+<text x="450.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Eastern Anatolia: the Highland, the Taurus and the Headwaters</text>
+<rect x="30" y="70" width="840" height="520" fill="#f3ead7" stroke="#3e4c59"/>
+<polygon points="310.0,122.0 625.0,122.0 814.0,165.3 842.0,286.7 758.0,356.0 562.0,330.0 380.0,295.3 282.0,217.3" fill="#e6dcc3" stroke="#7a5200" stroke-width="1" stroke-dasharray="4 3"/>
+<polygon points="30.0,70.0 128.0,70.0 191.0,87.3 275.0,104.7 345.0,113.3 429.0,113.3 485.0,113.3 548.0,78.7 562.0,70.0" fill="#cfe3f3" stroke="#1d4e89" stroke-width="1"/>
+<polygon points="30.0,590.0 30.0,486.0 72.0,477.3 121.0,494.7 163.0,477.3 184.0,494.7 163.0,546.7 163.0,590.0" fill="#cfe3f3" stroke="#1d4e89" stroke-width="1"/>
+<polygon points="611.0,291.0 653.0,299.7 688.0,291.0 702.0,321.3 674.0,338.7 632.0,347.3 604.0,330.0" fill="#cfe3f3" stroke="#1d4e89" stroke-width="1"/>
+<polygon points="821.0,356.0 849.0,382.0 842.0,434.0 814.0,408.0" fill="#cfe3f3" stroke="#1d4e89" stroke-width="1"/>
+<polygon points="800.0,148.0 828.0,165.3 821.0,187.0 796.5,174.0" fill="#cfe3f3" stroke="#1d4e89" stroke-width="1"/>
+<polyline points="30.0,468.7 100.0,442.7 205.0,408.0 296.0,373.3 415.0,347.3 520.0,338.7 604.0,356.0 695.0,390.7 772.0,425.3" fill="none" stroke="#7a5200" stroke-width="5" stroke-dasharray="10 5" stroke-opacity="0.8"/>
+<polyline points="555.0,191.3 531.9,203.7 450.0,221.7 415.0,234.7 373.0,286.7 362.5,304.0" fill="none" stroke="#1d4e89" stroke-width="2.5"/>
+<polyline points="702.0,234.7 625.0,278.0 555.0,291.0 450.0,304.0 362.5,304.0" fill="none" stroke="#1d4e89" stroke-width="2.5"/>
+<polyline points="362.5,304.0 352.0,347.3 331.0,408.0 310.0,451.3 311.1,474.8 324.0,520.7 380.0,551.0 443.0,590.0" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<polyline points="403.1,358.6 464.0,382.0 548.0,416.7 604.0,434.0 632.0,477.3 670.7,515.5 681.0,590.0" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<polyline points="597.0,330.0 541.0,364.7 492.0,386.3" fill="none" stroke="#1d4e89" stroke-width="1.5"/>
+<polyline points="562.0,217.3 625.0,191.3 702.0,200.0 758.0,208.7 800.0,243.3 870.0,278.0" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<polyline points="464.0,178.3 520.0,148.0 555.0,104.7 563.4,70.0" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<text x="240.0" y="87.3" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">黑海</text>
+<text x="240.0" y="101.3" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Black Sea</text>
+<text x="93.0" y="542.3" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">大海（地中海）</text>
+<text x="93.0" y="556.3" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Mediterranean</text>
+<text x="653.0" y="319.6" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">凡湖</text>
+<text x="653.0" y="333.6" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Lake Van</text>
+<text x="800.0" y="447.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">烏爾米耶湖</text>
+<text x="800.0" y="461.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Lake Urmia</text>
+<text x="772.0" y="135.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">塞凡湖</text>
+<text x="772.0" y="149.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Lake Sevan</text>
+<text x="184.0" y="455.7" font-size="13" text-anchor="middle" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">托魯斯山</text>
+<text x="184.0" y="469.7" font-size="11" text-anchor="middle" fill="#7a5200" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Taurus</text>
+<text x="394.0" y="169.7" font-size="13" text-anchor="middle" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞美尼亞高原</text>
+<text x="394.0" y="183.7" font-size="11" text-anchor="middle" fill="#7a5200" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Armenian highland</text>
+<text x="429.0" y="204.3" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">幼發拉底河（弗拉特）</text>
+<text x="429.0" y="218.3" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Euphrates (Frat)</text>
+<text x="520.0" y="273.7" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">穆拉特河</text>
+<text x="520.0" y="287.7" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Murad</text>
+<text x="362.5" y="408.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">幼發拉底河</text>
+<text x="362.5" y="422.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Euphrates</text>
+<text x="492.0" y="421.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">底格里斯河</text>
+<text x="492.0" y="435.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Tigris</text>
+<text x="688.0" y="169.7" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">阿拉斯河</text>
+<text x="688.0" y="183.7" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Aras</text>
+<text x="492.0" y="117.7" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">喬魯赫河</text>
+<text x="492.0" y="131.7" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Çoruh</text>
+<polygon points="750.9,217.7 742.9,231.7 758.9,231.7" fill="#9b2226"/>
+<text x="740.9" y="213.7" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞拉臘山（阿勒山／馬西斯）</text>
+<text x="740.9" y="227.7" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ararat (Ağrı Dağı / Masis)</text>
+<circle cx="531.9" cy="203.7" r="4.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.2"/>
+<text x="541.9" y="195.7" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">埃爾祖魯姆</text>
+<text x="541.9" y="209.7" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Erzurum</text>
+<circle cx="382.3" cy="471.8" r="4.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.2"/>
+<text x="392.3" y="485.8" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">哈蘭</text>
+<text x="392.3" y="499.8" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Haran</text>
+<circle cx="311.1" cy="474.8" r="4.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.2"/>
+<text x="301.1" y="488.8" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">迦基米施</text>
+<text x="301.1" y="502.8" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Carchemish</text>
+<circle cx="670.7" cy="515.5" r="4.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.2"/>
+<text x="680.7" y="519.5" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">尼尼微</text>
+<text x="680.7" y="533.5" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Nineveh</text>
+<text x="40.5" y="308.3" font-size="12" text-anchor="start" fill="#1e4d38" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">← 往西：加帕多家（徒 2:9）</text>
+<text x="40.5" y="322.3" font-size="11" text-anchor="start" fill="#1e4d38" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">← westward: Cappadocia (Acts 2:9)</text>
+<text x="450.0" y="614.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">地點在持有的座標上；高原、山脈、湖泊、河流與海岸為示意。</text>
+<text x="450.0" y="630.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Places at held coordinates; plateau, ranges, lakes, rivers and coasts schematic.</text>
+</svg>

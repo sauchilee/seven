@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-label="Rain in Winter: Four Cities of the Roman World">
+<rect width="900" height="560" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雨下在冬天：羅馬世界四座城的雨量</text>
+<text x="450.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Rain in Winter: Four Cities of the Roman World</text>
+<rect x="80" y="130" width="760" height="300" fill="#ffffff" stroke="#3e4c59"/>
+<line x1="80" y1="430.0" x2="840" y2="430.0" stroke="#d9dee3"/>
+<text x="72.0" y="434.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">0</text>
+<line x1="80" y1="370.0" x2="840" y2="370.0" stroke="#d9dee3"/>
+<text x="72.0" y="374.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">30</text>
+<line x1="80" y1="310.0" x2="840" y2="310.0" stroke="#d9dee3"/>
+<text x="72.0" y="314.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">60</text>
+<line x1="80" y1="250.0" x2="840" y2="250.0" stroke="#d9dee3"/>
+<text x="72.0" y="254.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">90</text>
+<line x1="80" y1="190.0" x2="840" y2="190.0" stroke="#d9dee3"/>
+<text x="72.0" y="194.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">120</text>
+<line x1="80" y1="130.0" x2="840" y2="130.0" stroke="#d9dee3"/>
+<text x="72.0" y="134.0" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">150</text>
+<rect x="85.0" y="290.8" width="11.8" height="139.2" fill="#1d4e89"><title>Rome Jan 69.6 mm</title></rect>
+<rect x="98.3" y="339.0" width="11.8" height="91.0" fill="#1e4d38"><title>Athens Jan 45.5 mm</title></rect>
+<rect x="111.7" y="154.8" width="11.8" height="275.2" fill="#6b2c5c"><title>Jerusalem Jan 137.6 mm</title></rect>
+<rect x="125.0" y="318.4" width="11.8" height="111.6" fill="#7a5200"><title>Alexandria Jan 55.8 mm</title></rect>
+<text x="111.7" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">1月</text>
+<text x="111.7" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Jan</text>
+<rect x="148.3" y="293.8" width="11.8" height="136.2" fill="#1d4e89"><title>Rome Feb 68.1 mm</title></rect>
+<rect x="161.7" y="356.6" width="11.8" height="73.4" fill="#1e4d38"><title>Athens Feb 36.7 mm</title></rect>
+<rect x="175.0" y="187.4" width="11.8" height="242.6" fill="#6b2c5c"><title>Jerusalem Feb 121.3 mm</title></rect>
+<rect x="188.3" y="328.8" width="11.8" height="101.2" fill="#7a5200"><title>Alexandria Feb 50.6 mm</title></rect>
+<text x="175.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">2月</text>
+<text x="175.0" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Feb</text>
+<rect x="211.7" y="308.6" width="11.8" height="121.4" fill="#1d4e89"><title>Rome Mar 60.7 mm</title></rect>
+<rect x="225.0" y="348.0" width="11.8" height="82.0" fill="#1e4d38"><title>Athens Mar 41.0 mm</title></rect>
+<rect x="238.3" y="288.8" width="11.8" height="141.2" fill="#6b2c5c"><title>Jerusalem Mar 70.6 mm</title></rect>
+<rect x="251.7" y="380.0" width="11.8" height="50.0" fill="#7a5200"><title>Alexandria Mar 25.0 mm</title></rect>
+<text x="238.3" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">3月</text>
+<text x="238.3" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Mar</text>
+<rect x="275.0" y="279.6" width="11.8" height="150.4" fill="#1d4e89"><title>Rome Apr 75.2 mm</title></rect>
+<rect x="288.3" y="378.2" width="11.8" height="51.8" fill="#1e4d38"><title>Athens Apr 25.9 mm</title></rect>
+<rect x="301.7" y="396.0" width="11.8" height="34.0" fill="#6b2c5c"><title>Jerusalem Apr 17.0 mm</title></rect>
+<rect x="315.0" y="424.2" width="11.8" height="5.8" fill="#7a5200"><title>Alexandria Apr 2.9 mm</title></rect>
+<text x="301.7" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">4月</text>
+<text x="301.7" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Apr</text>
+<rect x="338.3" y="310.6" width="11.8" height="119.4" fill="#1d4e89"><title>Rome May 59.7 mm</title></rect>
+<rect x="351.7" y="400.8" width="11.8" height="29.2" fill="#1e4d38"><title>Athens May 14.6 mm</title></rect>
+<rect x="365.0" y="419.8" width="11.8" height="10.2" fill="#6b2c5c"><title>Jerusalem May 5.1 mm</title></rect>
+<rect x="378.3" y="427.4" width="11.8" height="2.6" fill="#7a5200"><title>Alexandria May 1.3 mm</title></rect>
+<text x="365.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">5月</text>
+<text x="365.0" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">May</text>
+<rect x="401.7" y="365.0" width="11.8" height="65.0" fill="#1d4e89"><title>Rome Jun 32.5 mm</title></rect>
+<rect x="415.0" y="411.6" width="11.8" height="18.4" fill="#1e4d38"><title>Athens Jun 9.2 mm</title></rect>
+<rect x="428.3" y="429.0" width="11.8" height="1.0" fill="#6b2c5c"><title>Jerusalem Jun 0.4 mm</title></rect>
+<rect x="441.7" y="429.0" width="11.8" height="1.0" fill="#7a5200"><title>Alexandria Jun 0.0 mm</title></rect>
+<text x="428.3" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">6月</text>
+<text x="428.3" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Jun</text>
+<rect x="465.0" y="389.8" width="11.8" height="40.2" fill="#1d4e89"><title>Rome Jul 20.1 mm</title></rect>
+<rect x="478.3" y="416.6" width="11.8" height="13.4" fill="#1e4d38"><title>Athens Jul 6.7 mm</title></rect>
+<rect x="491.7" y="429.0" width="11.8" height="1.0" fill="#6b2c5c"><title>Jerusalem Jul 0.0 mm</title></rect>
+<rect x="505.0" y="429.0" width="11.8" height="1.0" fill="#7a5200"><title>Alexandria Jul 0.0 mm</title></rect>
+<text x="491.7" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">7月</text>
+<text x="491.7" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Jul</text>
+<rect x="528.3" y="364.6" width="11.8" height="65.4" fill="#1d4e89"><title>Rome Aug 32.7 mm</title></rect>
+<rect x="541.7" y="423.6" width="11.8" height="6.4" fill="#1e4d38"><title>Athens Aug 3.2 mm</title></rect>
+<rect x="555.0" y="429.0" width="11.8" height="1.0" fill="#6b2c5c"><title>Jerusalem Aug 0.0 mm</title></rect>
+<rect x="568.3" y="425.0" width="11.8" height="5.0" fill="#7a5200"><title>Alexandria Aug 2.5 mm</title></rect>
+<text x="555.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">8月</text>
+<text x="555.0" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Aug</text>
+<rect x="591.7" y="289.2" width="11.8" height="140.8" fill="#1d4e89"><title>Rome Sep 70.4 mm</title></rect>
+<rect x="605.0" y="397.8" width="11.8" height="32.2" fill="#1e4d38"><title>Athens Sep 16.1 mm</title></rect>
+<rect x="618.3" y="427.6" width="11.8" height="2.4" fill="#6b2c5c"><title>Jerusalem Sep 1.2 mm</title></rect>
+<rect x="631.7" y="426.0" width="11.8" height="4.0" fill="#7a5200"><title>Alexandria Sep 2.0 mm</title></rect>
+<text x="618.3" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">9月</text>
+<text x="618.3" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Sep</text>
+<rect x="655.0" y="241.2" width="11.8" height="188.8" fill="#1d4e89"><title>Rome Oct 94.4 mm</title></rect>
+<rect x="668.3" y="362.4" width="11.8" height="67.6" fill="#1e4d38"><title>Athens Oct 33.8 mm</title></rect>
+<rect x="681.7" y="409.8" width="11.8" height="20.2" fill="#6b2c5c"><title>Jerusalem Oct 10.1 mm</title></rect>
+<rect x="695.0" y="413.8" width="11.8" height="16.2" fill="#7a5200"><title>Alexandria Oct 8.1 mm</title></rect>
+<text x="681.7" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">10月</text>
+<text x="681.7" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Oct</text>
+<rect x="718.3" y="200.2" width="11.8" height="229.8" fill="#1d4e89"><title>Rome Nov 114.9 mm</title></rect>
+<rect x="731.7" y="303.6" width="11.8" height="126.4" fill="#1e4d38"><title>Athens Nov 63.2 mm</title></rect>
+<rect x="745.0" y="314.6" width="11.8" height="115.4" fill="#6b2c5c"><title>Jerusalem Nov 57.7 mm</title></rect>
+<rect x="758.3" y="368.8" width="11.8" height="61.2" fill="#7a5200"><title>Alexandria Nov 30.6 mm</title></rect>
+<text x="745.0" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">11月</text>
+<text x="745.0" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Nov</text>
+<rect x="781.7" y="224.8" width="11.8" height="205.2" fill="#1d4e89"><title>Rome Dec 102.6 mm</title></rect>
+<rect x="795.0" y="306.6" width="11.8" height="123.4" fill="#1e4d38"><title>Athens Dec 61.7 mm</title></rect>
+<rect x="808.3" y="205.8" width="11.8" height="224.2" fill="#6b2c5c"><title>Jerusalem Dec 112.1 mm</title></rect>
+<rect x="821.7" y="334.0" width="11.8" height="96.0" fill="#7a5200"><title>Alexandria Dec 48.0 mm</title></rect>
+<text x="808.3" y="448.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">12月</text>
+<text x="808.3" y="463.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Dec</text>
+<rect x="80" y="56" width="12" height="12" fill="#1d4e89"/>
+<text x="98.0" y="66.0" font-size="11.5" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">羅馬 Rome (Ciampino)：每年約 777 mm</text>
+<rect x="80" y="71" width="12" height="12" fill="#1e4d38"/>
+<text x="98.0" y="81.0" font-size="11.5" text-anchor="start" fill="#1e4d38" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雅典 Athens (Hellinikon)：每年約 376 mm</text>
+<rect x="80" y="86" width="12" height="12" fill="#6b2c5c"/>
+<text x="98.0" y="96.0" font-size="11.5" text-anchor="start" fill="#6b2c5c" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">耶路撒冷 Jerusalem：每年約 531 mm</text>
+<rect x="80" y="101" width="12" height="12" fill="#7a5200"/>
+<text x="98.0" y="111.0" font-size="11.5" text-anchor="start" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞歷山大 Alexandria（只有 8 個全年 only 8 full years）：每年約 223 mm</text>
+<text x="30.0" y="272.0" font-size="12" text-anchor="middle" fill="#3e4c59" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雨量</text>
+<text x="30.0" y="288.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">mm</text>
+<text x="450.0" y="502.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">資料：NOAA NCEI 每月氣候摘要，1991–2020；平均值由燈臺計算。亞歷山大在這三十年只有 8 個全年的紀錄，數字較薄。</text>
+<text x="450.0" y="520.0" font-size="10.5" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Data: NOAA NCEI Global Summary of the Month, 1991–2020; averages computed by the Lampstand.</text>
+<text x="450.0" y="536.0" font-size="10.5" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Alexandria has only 8 full years in these thirty, so its figure is thin. Antioch: insufficient data (no station found).</text>
+<text x="450.0" y="552.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">安提阿：資料不足（沒有找到測站）。</text>
+</svg>

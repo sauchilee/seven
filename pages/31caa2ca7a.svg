@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" role="img" aria-label="From Jerusalem to the Rivers of Babylon">
+<rect width="900" height="630" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">從耶路撒冷到巴比倫的河邊</text>
+<text x="450.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">From Jerusalem to the Rivers of Babylon</text>
+<defs><clipPath id="m"><rect x="30" y="70" width="840" height="476.0"/></clipPath></defs>
+<rect x="30" y="70" width="840" height="476.0" fill="#f3ead7" stroke="#3e4c59"/>
+<g clip-path="url(#m)">
+<polygon points="-194.0,14.0 -194.0,148.4 58.0,148.4 147.6,137.2 136.4,170.8 130.8,266.0 102.8,318.6 92.7,334.3 77.6,378.0 52.4,434.0 41.2,462.0 30.0,574.0 -194.0,574.0 -194.0,14.0" fill="#cfe3f3" stroke="#1d4e89" stroke-width="1"/>
+<polygon points="814.0,518.0 903.6,523.6 1038.0,574.0 1038.0,630.0 842.0,630.0 814.0,557.2 814.0,518.0" fill="#cfe3f3" stroke="#1d4e89" stroke-width="1"/>
+<polyline points="304.4,70.0 265.2,109.2 255.1,135.5 310.0,184.8 416.4,268.8 550.8,327.6 606.8,372.4 679.6,445.2 718.8,467.6 791.6,495.6 814.0,518.0" fill="none" stroke="#1d4e89" stroke-width="2.4"/>
+<polyline points="382.8,75.6 489.2,109.2 542.4,161.8 567.6,221.2 612.4,333.2 690.8,394.8 780.4,462.0" fill="none" stroke="#1d4e89" stroke-width="2.4"/>
+<polyline points="99.2,418.5 159.6,320.9 172.5,269.8 254.9,135.6 310.0,184.8 416.4,268.8 550.8,327.6 613.6,376.0" fill="none" stroke="#9b2226" stroke-width="3" stroke-dasharray="8 5"/>
+<line x1="99.2" y1="418.5" x2="613.6" y2="376.0" stroke="#3e4c59" stroke-width="1.5" stroke-dasharray="2 4"/>
+</g>
+<text x="63.6" y="338.8" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">大海</text>
+<text x="63.6" y="353.8" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Great Sea</text>
+<text x="870.0" y="529.2" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">波斯灣</text>
+<text x="870.0" y="544.2" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Persian Gulf</text>
+<text x="366.0" y="238.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">幼發拉底河</text>
+<text x="366.0" y="253.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Euphrates</text>
+<text x="612.4" y="238.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">底格里斯河</text>
+<text x="612.4" y="253.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Tigris</text>
+<text x="394.0" y="462.0" font-size="13" text-anchor="middle" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">敘利亞—阿拉伯沙漠</text>
+<text x="394.0" y="477.0" font-size="11" text-anchor="middle" fill="#7a5200" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Syro-Arabian desert</text>
+<circle cx="613.6" cy="376.0" r="4.5" fill="#9b2226" stroke="#9b2226" stroke-width="2"/>
+<text x="621.6" y="368.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">巴比倫</text>
+<text x="621.6" y="381.0" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Babylon</text>
+<circle cx="99.2" cy="418.5" r="4.5" fill="#1f2933" stroke="#1f2933" stroke-width="2"/>
+<text x="107.2" y="430.5" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">耶路撒冷</text>
+<text x="107.2" y="443.5" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Jerusalem</text>
+<circle cx="159.6" cy="320.9" r="4.5" fill="#1f2933" stroke="#1f2933" stroke-width="2"/>
+<text x="167.6" y="326.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">大馬士革</text>
+<text x="167.6" y="339.9" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Damascus</text>
+<circle cx="172.5" cy="269.8" r="4.5" fill="#1f2933" stroke="#1f2933" stroke-width="2"/>
+<text x="180.5" y="273.8" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">利比拉</text>
+<text x="180.5" y="286.8" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Riblah</text>
+<circle cx="254.9" cy="135.6" r="4.5" fill="#1f2933" stroke="#1f2933" stroke-width="2"/>
+<text x="246.9" y="125.6" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">迦基米施</text>
+<text x="246.9" y="138.6" font-size="10.5" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Carchemish</text>
+<circle cx="311.8" cy="133.6" r="4.5" fill="#1e4d38" stroke="#1e4d38" stroke-width="2"/>
+<text x="319.8" y="125.6" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">哈蘭</text>
+<text x="319.8" y="138.6" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Haran</text>
+<circle cx="542.6" cy="161.9" r="4.5" fill="#6b2c5c" stroke="#6b2c5c" stroke-width="2"/>
+<text x="550.6" y="157.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">尼尼微</text>
+<text x="550.6" y="170.9" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Nineveh</text>
+<circle cx="828.4" cy="395.4" r="4.5" fill="#6b2c5c" stroke="#6b2c5c" stroke-width="2"/>
+<text x="820.4" y="409.4" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">書珊</text>
+<text x="820.4" y="422.4" font-size="10.5" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Susa</text>
+<circle cx="842.8" cy="249.3" r="4.5" fill="#6b2c5c" stroke="#6b2c5c" stroke-width="2"/>
+<text x="834.8" y="253.3" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞馬他</text>
+<text x="834.8" y="266.3" font-size="10.5" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ecbatana</text>
+<circle cx="707.8" cy="464.1" r="4.5" fill="#1e4d38" stroke="#1e4d38" stroke-width="2"/>
+<text x="715.8" y="478.1" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">吾珥</text>
+<text x="715.8" y="491.1" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ur</text>
+<circle cx="597.2" cy="344.8" r="5" fill="#ffffff" stroke="#7a5200" stroke-width="2"/>
+<text x="589.2" y="338.8" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞甲</text>
+<text x="589.2" y="351.8" font-size="10.5" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Accad</text>
+<circle cx="681.6" cy="388.0" r="5" fill="#ffffff" stroke="#7a5200" stroke-width="2"/>
+<text x="689.6" y="406.0" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">以力 ≈</text>
+<text x="689.6" y="419.0" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Erech ≈</text>
+<circle cx="658.9" cy="398.9" r="5" fill="#ffffff" stroke="#9b2226" stroke-width="2"/>
+<text x="666.9" y="402.9" font-size="12" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">提勒亞畢 ≈</text>
+<text x="666.9" y="415.9" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Tel-abib ≈</text>
+<circle cx="593.5" cy="341.1" r="5" fill="#ffffff" stroke="#9b2226" stroke-width="2"/>
+<text x="585.5" y="363.1" font-size="12" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">迦巴魯河 ≈</text>
+<text x="585.5" y="376.1" font-size="10.5" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">River Chebar ≈</text>
+<text x="30.0" y="568.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">紅虛線＝被擄的人走的路（示意）：耶路撒冷—大馬士革—利比拉—迦基米施—順幼發拉底河而下—巴比倫，約 1,375 公里；灰點線＝直線約 869 公里。</text>
+<text x="30.0" y="584.0" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Red dashes = the exiles' way (schematic): Jerusalem, Damascus, Riblah, Carchemish, down the Euphrates to Babylon, about 1,375 km; grey dots = straight line, about 869 km.</text>
+<text x="30.0" y="602.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">距離都是持有座標之間的大圓直線，由燈臺計算，不是道路長度。空心圈 ≈ ＝資料彼此相差較大，位置只是大約。海岸、河流為示意線。</text>
+<text x="30.0" y="618.0" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Distances are great-circle lines between held coordinates, computed by the Lampstand, not road lengths. Hollow ≈ = sources differ widely, place approximate. Coasts and rivers schematic.</text>
+</svg>

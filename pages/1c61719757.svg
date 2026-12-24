@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" role="img" aria-label="A Timeline of the Persian Capitals">
+<rect width="920" height="520" fill="#ffffff"/>
+<text x="460.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">波斯京城的年代線</text>
+<text x="460.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">A Timeline of the Persian Capitals</text>
+<line x1="70.0" y1="200" x2="850.0" y2="200" stroke="#1f2933" stroke-width="2"/>
+<line x1="70.0" y1="194" x2="70.0" y2="206" stroke="#1f2933"/>
+<text x="70.0" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">750 BC</text>
+<line x1="156.7" y1="194" x2="156.7" y2="206" stroke="#1f2933"/>
+<text x="156.7" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">700 BC</text>
+<line x1="243.3" y1="194" x2="243.3" y2="206" stroke="#1f2933"/>
+<text x="243.3" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">650 BC</text>
+<line x1="330.0" y1="194" x2="330.0" y2="206" stroke="#1f2933"/>
+<text x="330.0" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">600 BC</text>
+<line x1="416.7" y1="194" x2="416.7" y2="206" stroke="#1f2933"/>
+<text x="416.7" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">550 BC</text>
+<line x1="503.3" y1="194" x2="503.3" y2="206" stroke="#1f2933"/>
+<text x="503.3" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">500 BC</text>
+<line x1="590.0" y1="194" x2="590.0" y2="206" stroke="#1f2933"/>
+<text x="590.0" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">450 BC</text>
+<line x1="676.7" y1="194" x2="676.7" y2="206" stroke="#1f2933"/>
+<text x="676.7" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">400 BC</text>
+<line x1="763.3" y1="194" x2="763.3" y2="206" stroke="#1f2933"/>
+<text x="763.3" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">350 BC</text>
+<line x1="850.0" y1="194" x2="850.0" y2="206" stroke="#1f2933"/>
+<text x="850.0" y="222.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">300 BC</text>
+<rect x="416.7" y="232" width="381.3" height="14" fill="#f3ead7" stroke="#7a5200"/>
+<text x="607.3" y="243.0" font-size="11" text-anchor="middle" fill="#7a5200" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">古波斯文碑文 550-330 BC Old Persian inscriptions (ISBE)</text>
+<line x1="156.7" y1="92" x2="156.7" y2="194" stroke="#9b2226" stroke-dasharray="3 3"/>
+<circle cx="156.7" cy="200" r="5" fill="#9b2226"/>
+<text x="160.7" y="78.0" font-size="12" text-anchor="start" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">約主前700年：亞馬他（約）建成</text>
+<text x="160.7" y="92.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">c. 700 BC: Ecbatana founded or rebuilt</text>
+<line x1="260.7" y1="128" x2="260.7" y2="194" stroke="#9b2226" stroke-dasharray="3 3"/>
+<circle cx="260.7" cy="200" r="5" fill="#9b2226"/>
+<text x="264.7" y="114.0" font-size="12" text-anchor="start" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">約主前640年：亞述毀書珊</text>
+<text x="264.7" y="128.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">c. 640 BC: Susa destroyed</text>
+<line x1="418.4" y1="92" x2="418.4" y2="194" stroke="#9b2226" stroke-dasharray="3 3"/>
+<circle cx="418.4" cy="200" r="5" fill="#9b2226"/>
+<text x="422.4" y="78.0" font-size="12" text-anchor="start" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">主前549年：古列取亞馬他</text>
+<text x="422.4" y="92.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">549 BC: Cyrus takes Ecbatana</text>
+<line x1="529.3" y1="128" x2="529.3" y2="194" stroke="#9b2226" stroke-dasharray="3 3"/>
+<circle cx="529.3" cy="200" r="5" fill="#9b2226"/>
+<text x="533.3" y="114.0" font-size="12" text-anchor="start" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">主前485-465年：亞哈隨魯（薛西）</text>
+<text x="533.3" y="128.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">485-465 BC: Ahasuerus (Xerxes)</text>
+<line x1="564.0" y1="164" x2="564.0" y2="194" stroke="#9b2226" stroke-dasharray="3 3"/>
+<circle cx="564.0" cy="200" r="5" fill="#9b2226"/>
+<text x="568.0" y="150.0" font-size="12" text-anchor="start" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">主前465-424年：亞達薛西一世</text>
+<text x="568.0" y="164.0" font-size="11" text-anchor="start" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">465-424 BC: Artaxerxes I</text>
+<text x="70.0" y="290.0" font-size="13" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">聖經的次序（不標年份） · the Bible's order (no years written)</text>
+<rect x="70" y="304" width="150" height="76" rx="6" fill="#ffffff" stroke="#1d4e89"/>
+<text x="145.0" y="326.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">古列元年：回歸的諭旨</text>
+<text x="145.0" y="346.0" font-size="10" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Cyrus' first year: the decree</text>
+<text x="145.0" y="368.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ezra 1:1</text>
+<text x="225.0" y="346.0" font-size="14" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">→</text>
+<rect x="230" y="304" width="150" height="76" rx="6" fill="#ffffff" stroke="#1d4e89"/>
+<text x="305.0" y="326.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞馬他尋得書卷；聖殿完工</text>
+<text x="305.0" y="346.0" font-size="10" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Scroll found; temple done</text>
+<text x="305.0" y="368.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ezra 6:2, 15</text>
+<text x="385.0" y="346.0" font-size="14" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">→</text>
+<rect x="390" y="304" width="150" height="76" rx="6" fill="#ffffff" stroke="#1d4e89"/>
+<text x="465.0" y="326.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">以斯帖在書珊</text>
+<text x="465.0" y="346.0" font-size="10" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Esther in Susa</text>
+<text x="465.0" y="368.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Esth 1:2</text>
+<text x="545.0" y="346.0" font-size="14" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">→</text>
+<rect x="550" y="304" width="150" height="76" rx="6" fill="#ffffff" stroke="#1d4e89"/>
+<text x="625.0" y="326.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">以斯拉上耶路撒冷</text>
+<text x="625.0" y="346.0" font-size="10" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ezra goes up</text>
+<text x="625.0" y="368.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Ezra 7:1</text>
+<text x="705.0" y="346.0" font-size="14" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">→</text>
+<rect x="710" y="304" width="150" height="76" rx="6" fill="#ffffff" stroke="#1d4e89"/>
+<text x="785.0" y="326.0" font-size="11" text-anchor="middle" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">尼希米在書珊禱告</text>
+<text x="785.0" y="346.0" font-size="10" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Nehemiah prays in Susa</text>
+<text x="785.0" y="368.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Neh 1:1, 11</text>
+<text x="70.0" y="412.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">亞歷山大取波斯波利斯和亞馬他：照 ISBE 記事，本檔不寫年份 · Alexander takes Persepolis and Ecbatana: the event as ISBE tells it, no year written</text>
+<text x="70.0" y="440.0" font-size="12" text-anchor="start" fill="#1e4d38" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">主後列入世界遺產（UNESCO）：波斯波利斯 1979 · 帕薩爾加德 2004 · 貝希斯敦 2006 · 書珊 2015</text>
+<text x="70.0" y="460.0" font-size="12" text-anchor="start" fill="#1e4d38" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">World Heritage (UNESCO), AD: Persepolis 1979 · Pasargadae 2004 · Bisotun 2006 · Susa 2015</text>
+<text x="70.0" y="492.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">年份只照 ISBE 1915 與 UNESCO 所給的 · years only as ISBE 1915 and UNESCO give them</text>
+</svg>
