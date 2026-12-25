@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 992" width="640" height="992" role="img" aria-label="From Magdala to Jerusalem">
+<rect width="640" height="992" fill="#ffffff"/>
+<text x="320.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">從抹大拉到耶路撒冷</text>
+<text x="320.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">From Magdala to Jerusalem</text>
+<rect x="60" y="80" width="520" height="780" fill="#f3ead7" stroke="#3e4c59"/>
+<ellipse cx="429.8" cy="195.6" rx="66.4" ry="104.0" fill="#cfe3f3" stroke="#1d4e89"/>
+<path d="M418.2,250.4 C406.7,426.7 435.6,600.0 406.7,784.9" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M366.2,784.9 L435.6,784.9 L424.0,860.0 L354.7,860.0 Z" fill="#cfe3f3" stroke="#1d4e89"/>
+<text x="463.8" y="201.6" font-size="12.5" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">加利利海</text>
+<text x="463.8" y="216.6" font-size="10.5" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Sea of Galilee</text>
+<text x="447.1" y="513.3" font-size="12" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">約旦河</text>
+<text x="447.1" y="528.3" font-size="10.5" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Jordan River</text>
+<text x="447.1" y="819.6" font-size="12" text-anchor="start" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">鹽海</text>
+<text x="447.1" y="834.6" font-size="10.5" text-anchor="start" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Dead Sea</text>
+<text x="233.3" y="108.9" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">加利利</text>
+<text x="233.3" y="124.9" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Galilee</text>
+<text x="175.6" y="513.3" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">撒瑪利亞</text>
+<text x="175.6" y="529.3" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Samaria</text>
+<text x="117.8" y="704.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">猶太</text>
+<text x="117.8" y="720.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Judea</text>
+<circle cx="421.2" cy="149.0" r="5.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="430.2" y="131.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">迦百農</text>
+<text x="430.2" y="145.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Capernaum</text>
+<circle cx="394.7" cy="198.1" r="5.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="385.7" y="210.1" font-size="13" text-anchor="end" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">提比哩亞</text>
+<text x="385.7" y="224.1" font-size="11" text-anchor="end" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Tiberias</text>
+<circle cx="263.1" cy="249.5" r="5.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="272.1" y="251.5" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">拿撒勒</text>
+<text x="272.1" y="265.5" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Nazareth</text>
+<circle cx="224.6" cy="786.4" r="5.5" fill="#9b2226" stroke="#ffffff" stroke-width="1.5"/>
+<text x="233.6" y="788.4" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">耶路撒冷</text>
+<text x="233.6" y="802.4" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Jerusalem</text>
+<circle cx="391.0" cy="168.2" r="12.5" fill="none" stroke="#6b2c5c" stroke-dasharray="3 3"/>
+<circle cx="391.0" cy="168.2" r="6" fill="#ffffff" stroke="#6b2c5c" stroke-width="2.5"/>
+<text x="379.0" y="160.2" font-size="13" text-anchor="end" fill="#6b2c5c" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">抹大拉（位置未能確定）</text>
+<text x="379.0" y="175.2" font-size="11" text-anchor="end" fill="#6b2c5c" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Magdala (site uncertain)</text>
+<line x1="279.6" y1="299.6" x2="244.9" y2="738.7" stroke="#9b2226" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="273.6" y="397.8" font-size="11.5" text-anchor="end" fill="#9b2226" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">往耶路撒冷</text>
+<text x="273.6" y="411.8" font-size="10.5" text-anchor="end" fill="#9b2226" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">to Jerusalem</text>
+<text x="320.0" y="886.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">空心圓：抹大拉的位置照燈臺所存的地名資料，誤差約 2.4 公里；虛線圈是這個範圍。</text>
+<text x="320.0" y="901.0" font-size="10.5" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Hollow point: Magdala placed by the held gazetteer, uncertain by about 2.4 km; the dashed ring shows that range.</text>
+<text x="320.0" y="924.0" font-size="11" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">虛線箭頭只表示方向（路 23:55；可 15:41）；不是實際的路線。</text>
+<text x="320.0" y="939.0" font-size="10.5" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The dashed line shows direction only (Luke 23:55; Mark 15:41), not the road taken.</text>
+<text x="320.0" y="962.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">湖、河與鹽海的形狀為示意；城鎮照燈臺所存座標。</text>
+<text x="320.0" y="977.0" font-size="10.5" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Lake, river and Dead Sea schematic; towns placed by held coordinates.</text>
+</svg>
