@@ -51,10 +51,10 @@
 <text x="845.0" y="344.0" font-size="20" text-anchor="middle" fill="#ffffff" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">75</text>
 <text x="450.0" y="394.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">藍色是七十，金色是七十五；「—」是本表沒有列出。</text>
 <text x="450.0" y="410.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Blue is seventy, gold is seventy-five; "—" means not listed here.</text>
-<text x="450.0" y="434.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">七十士譯本把約瑟在埃及的幾個孫子也算在內，所以作七十五；兩個數字各按自己的算法，都是對的。</text>
-<text x="450.0" y="450.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The Septuagint also counts Joseph's grandsons born in Egypt, so it reads seventy-five; each number is right for what it counts.</text>
-<text x="450.0" y="474.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">司提反照他的聽眾所讀的希臘文聖經說話（徒 7:14）。</text>
-<text x="450.0" y="490.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Stephen spoke from the Greek Bible his hearers read (Acts 7:14).</text>
+<text x="450.0" y="434.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">七十士譯本在創 46:20 加上了瑪拿西和以法蓮的子孫五人，所以作七十五；兩個數字各按自己的算法，都是對的。</text>
+<text x="450.0" y="450.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The Septuagint adds five sons and grandsons of Manasseh and Ephraim at Gen 46:20, so it reads seventy-five; each number is right for what it counts.</text>
+<text x="450.0" y="474.0" font-size="12" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">司提反照希臘文聖經說話（徒 7:14）。</text>
+<text x="450.0" y="490.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Stephen spoke from the Greek Bible (Acts 7:14).</text>
 <text x="450.0" y="514.0" font-size="12" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">資料：BHSA 希伯來文舊約；燈臺所存的七十士譯本文本（BTB）；翁克羅斯譯本 Taj 文本（stdref.py）；OpenGNT 希臘文新約。</text>
 <text x="450.0" y="530.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Data: BHSA Hebrew OT; the held Septuagint text (BTB); Targum Onkelos, the Taj text (stdref.py); OpenGNT Greek NT.</text>
 </svg>
