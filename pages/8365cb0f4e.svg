@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-label="Two Names: How Often “Jacob” and “Israel” Appear">
+<rect width="900" height="430" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">兩個名字：雅各與以色列出現的次數</text>
+<text x="450.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Two Names: How Often “Jacob” and “Israel” Appear</text>
+<text x="40.0" y="82.0" font-size="13.5" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">創世記裏，改名以後（創 32:28 之後）</text>
+<text x="40.0" y="98.0" font-size="11.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">In Genesis after the new name is given (after Gen 32:28)</text>
+<text x="150.0" y="124.0" font-size="12.5" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雅各 Jacob</text>
+<rect x="160" y="108" width="560.0" height="21" fill="#7a5200"/>
+<text x="728.0" y="124.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">77</text>
+<text x="150.0" y="152.0" font-size="12.5" text-anchor="end" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">以色列 Israel</text>
+<rect x="160" y="136" width="305.5" height="21" fill="#1d4e89"/>
+<text x="473.5" y="152.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">42</text>
+<text x="40.0" y="190.0" font-size="13.5" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">整部舊約（希伯來文本）</text>
+<text x="40.0" y="206.0" font-size="11.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The whole Old Testament (Hebrew text)</text>
+<text x="150.0" y="232.0" font-size="12.5" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雅各 Jacob</text>
+<rect x="160" y="216" width="78.0" height="21" fill="#7a5200"/>
+<text x="246.0" y="232.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">349</text>
+<text x="150.0" y="260.0" font-size="12.5" text-anchor="end" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">以色列 Israel</text>
+<rect x="160" y="244" width="560.0" height="21" fill="#1d4e89"/>
+<text x="728.0" y="260.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">2506</text>
+<text x="40.0" y="298.0" font-size="13.5" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">整部新約（希臘文本）</text>
+<text x="40.0" y="314.0" font-size="11.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The whole New Testament (Greek text)</text>
+<text x="150.0" y="340.0" font-size="12.5" text-anchor="end" fill="#7a5200" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">雅各 Jacob</text>
+<rect x="160" y="324" width="222.4" height="21" fill="#7a5200"/>
+<text x="390.4" y="340.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">27</text>
+<text x="150.0" y="368.0" font-size="12.5" text-anchor="end" fill="#1d4e89" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">以色列 Israel</text>
+<rect x="160" y="352" width="560.0" height="21" fill="#1d4e89"/>
+<text x="728.0" y="368.0" font-size="13" text-anchor="start" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">68</text>
+<text x="450.0" y="398.0" font-size="11.5" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">每一組各用自己的比例尺。數的是名字出現的次數（不論指誰），由 counts.py 照 BHSA 與 OpenGNT 計算。</text>
+<text x="450.0" y="416.0" font-size="10.5" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Each group has its own scale. The counts are of the name wherever it stands (whoever bears it), by counts.py from BHSA and OpenGNT.</text>
+</svg>
