@@ -199,6 +199,25 @@ function rfKey(C, K, nd){
   grp('本框', 'This box', RF_KL.all, '');
   return G.length ? `<details class="rfkey"><summary>${C.W('圖例', 'Key')}</summary>${G.join('')}</details>` : '';
 }
+/* WSCORE_1229 (BILIT_1229): the two-letter core, a memory aid (a hypothesis, not agreed): groups only from a named held source; 候選 = a candidate
+   shown only where a lexicon gloss holds the source's own sense word (wsroot_2026-12-29/tools/wscore_data.py; fam.bc from wscore_site.fam_bc) */
+const RFBC_CSS = '.wsrf details.rfbc{margin:.5rem 0;border:1.5px dashed #8a6d3b;border-radius:8px;padding:.25rem .6rem;background:#fffaf0}.wsrf details.rfbc>summary{font-weight:600;color:#6b4f1d;cursor:pointer}.wsrf .rfbcg{margin:.4rem 0;padding:.3rem 0;border-top:1px solid #ead9b8}.wsrf .rfbch{font-weight:700;color:#6b4f1d}.wsrf .rfbcr{margin:.12rem 0 .12rem .6rem}.wsrf .rfbcc{display:inline-block;border:1px solid #b07a1a;color:#8a5a00;border-radius:4px;padding:0 .25rem;font-size:.82em;margin-right:.25rem}.wsrf .rfbcq{font-size:.86em;color:#554;margin:.1rem 0 .1rem .6rem}.wsrf .rfbcin{font-weight:700}';
+function rfCore(C, fam){
+  const B = fam.bc, inF = new Set(fam.m.concat(fam.nm || []).map(z => z.s).concat([fam.r]));
+  const who = m => `${OP(m.l)} <b>${m.s}</b>${m.tr ? ` <span class="otr">${e(m.tr)}</span>` : ''} “${e(m.g)}” · ${m.n} ${C.W('次', 'tokens')}${inF.has(m.s) ? ` · <span class="rfbcin">${C.W('本家族', 'this family')}</span>` : ''} · ${m.a ? C.link(m.a) : `<a class="wdk rfq" href="#q=${e(m.s)}" title="${e('搜尋全部 Search everything: ' + m.s)}">${C.W('尚無研究', 'no study yet')} · Strong’s ${m.s}</a>`/* RFQ_1229 */}`;
+  const sn = k => { const s = B.src[k] || [k, k]; return C.W(s[0], s[1]); };
+  const H = [`<div class="wdcap">${C.W('這是幫助記憶的方法，不是字源推導。各文法書都同意聖經希伯來文的動詞是三個字母的字根；「兩個字母的核心」是歷史上的一個假說，學界未有共識。下面每一組都出自一本具名的書；組員是書中列出、並在 BHSA 中找到的字根。', 'A memory aid, not a derivation. The grammars agree that the Biblical Hebrew verb is triliteral; the two-letter core is a historical hypothesis, not agreed. Each group below comes from a named book; its members are the roots that book lists, found in BHSA.')}</div>`];
+  for (const c of B.c) {
+    const sense = c.srcs.map(s => s.sense).filter(Boolean)[0];
+    H.push(`<div class="rfbcg" data-core="${e(c.id)}"><div class="rfbch">${C.W('核心', 'Core')} ${OP(c.core)} · ${sense ? C.W(c.zh || e(sense), e(sense)) : C.W('來源未說明共同意思', 'the source names no shared sense')}</div>`
+      + c.m.map(m => `<div class="rfbcr">${who(m)}</div>`).join('')
+      + c.cand.map(m => `<div class="rfbcr rfbccand"><span class="rfbcc">候選 candidate</span>${who(m)} <span class="wdk">${C.W('字典釋義含來源的意思詞：', 'lexicon gloss holds the source’s sense word: ')}${e((m.why || []).join(', '))}</span></div>`).join('')
+      + c.srcs.map(s => `<div class="rfbcq rfbcsrc">${C.W('來源', 'Source')}: ${sn(s.src)} · ${e(s.loc)} · “${e(s.quote)}”</div>`).join('') + '</div>');
+  }
+  H.push((B.caution || []).map(q => `<div class="rfbcq">${C.W('文法家的提醒', 'The grammarians’ caution')} (${e(q.loc)}): “${e(q.quote)}”</div>`).join(''));
+  return `<style>${RFBC_CSS}</style><details class="rfbc"><summary>${C.W('兩字母核心：記憶法（假說，學界未有共識）', 'Two-Letter Core: a Memory Aid (a hypothesis, not agreed)')} (${B.c.length})</summary>${H.join('')}</details>`;
+}
+/* /WSCORE_1229 */
 function rfView(C, K, s, fam, src){
   const byS = {}, own = new Set(C.x.w || []); fam.m.concat(fam.nm || []).forEach(z => byS[z.s] = z);
   const nd = rfNeed(fam), H = [], root = byS[fam.r], me = byS[s];
@@ -220,6 +239,7 @@ function rfView(C, K, s, fam, src){
   if ((fam.nm || []).length) H.push(`<details class="rfnm"${fam.nm.some(z => own.has(z.s)) ? ' open' : ''}><summary>${C.W('名字', 'Names')} (${fam.nm.length} · ${fam.nn} ${C.W('次', 'tokens')})</summary>${fam.nm.map(z => mem(z, z.s === s)).join('')}</details>`);
   if ((fam.pk || []).length) H.push(`<details class="rfpk"><summary>${C.W('可能的親屬', 'Possible Kin')} (${fam.pk.length})</summary>${fam.pk.map(q => `<div class="rfpkr${q.s[0] === 'G' ? ' rfgk' : ''}">${OP(q.l)} <b>${q.s}</b> “${e(q.g)}” · ${q.n} ${C.W('次', 'tokens')} · `
     + (q.d === 'up' ? `${C.W('成員', 'member')} ${q.via} ${C.W('或許出自此字', 'perhaps comes from this word')}` : `${C.W('此字或許出自成員', 'this word perhaps comes from member')} ${q.via}`) + ` <span class="wdk">Strong’s: ${e(q.txt)}</span>${q.a ? ' · ' + C.link(q.a) : ''}</div>`).join('')}</details>`);
+  if (fam.bc && (fam.bc.c || []).length) H.push(rfCore(C, fam));   /* WSCORE_1229 */
   H.push(rfKey(C, K, nd));
   H.push(`<div class="wdsrc">${C.W('資料：', 'Source: ')}${e(src || '')}</div>`);
   return {html: H.join(''), byS};
