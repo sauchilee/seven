@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 401" width="900" height="401" role="img" aria-label="The Three Cities Side by Side">
+<rect width="900" height="401" fill="#ffffff"/>
+<text x="450.0" y="28.0" font-size="18" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">三城並排看</text>
+<text x="450.0" y="50.0" font-size="14" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The Three Cities Side by Side</text>
+<rect x="30" y="75" width="150" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="105.0" y="103.0" font-size="12.5" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif"></text>
+<rect x="180" y="75" width="240" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="300.0" y="94.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">腓立比</text>
+<text x="300.0" y="110.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Philippi</text>
+<rect x="420" y="75" width="240" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="540.0" y="94.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">帖撒羅尼迦</text>
+<text x="540.0" y="110.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Thessalonica</text>
+<rect x="660" y="75" width="210" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="765.0" y="94.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">庇哩亞</text>
+<text x="765.0" y="110.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Berea</text>
+<rect x="30" y="121" width="150" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="105.0" y="140.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">地位</text>
+<text x="105.0" y="156.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Status</text>
+<rect x="180" y="121" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="300.0" y="140.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">羅馬殖民地</text>
+<text x="300.0" y="156.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Roman colony</text>
+<rect x="420" y="121" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="540.0" y="140.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">省城、自由城</text>
+<text x="540.0" y="156.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">metropolis, free city</text>
+<rect x="660" y="121" width="210" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="765.0" y="140.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">人口多的城</text>
+<text x="765.0" y="156.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">a populous city</text>
+<rect x="30" y="167" width="150" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="105.0" y="186.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">官長</text>
+<text x="105.0" y="202.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Rulers</text>
+<rect x="180" y="167" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="300.0" y="186.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">官長、差役</text>
+<text x="300.0" y="202.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">magistrates, lictors</text>
+<rect x="420" y="167" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="540.0" y="186.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">地方官</text>
+<text x="540.0" y="202.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">politarchs</text>
+<rect x="660" y="167" width="210" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="765.0" y="195.0" font-size="12.5" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">（未記 not stated）</text>
+<rect x="30" y="213" width="150" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="105.0" y="232.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">猶太人</text>
+<text x="105.0" y="248.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">The Jews</text>
+<rect x="180" y="213" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="300.0" y="232.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">河邊禱告的地方</text>
+<text x="300.0" y="248.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">place of prayer</text>
+<rect x="420" y="213" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="540.0" y="232.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">會堂</text>
+<text x="540.0" y="248.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">synagogue</text>
+<rect x="660" y="213" width="210" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="765.0" y="232.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">會堂</text>
+<text x="765.0" y="248.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">synagogue</text>
+<rect x="30" y="259" width="150" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="105.0" y="278.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">回應</text>
+<text x="105.0" y="294.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Response</text>
+<rect x="180" y="259" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="300.0" y="287.0" font-size="12.5" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 16:14-15, 33-34</text>
+<rect x="420" y="259" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="540.0" y="287.0" font-size="12.5" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 17:4-5</text>
+<rect x="660" y="259" width="210" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="765.0" y="287.0" font-size="12.5" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 17:11-12</text>
+<rect x="30" y="305" width="150" height="46" fill="#f3ead7" stroke="#3e4c59"/>
+<text x="105.0" y="324.0" font-size="13" text-anchor="middle" fill="#1f2933" font-weight="bold" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">離開</text>
+<text x="105.0" y="340.0" font-size="11" text-anchor="middle" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">Leaving</text>
+<rect x="180" y="305" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="300.0" y="333.0" font-size="12.5" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 16:39-40</text>
+<rect x="420" y="305" width="240" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="540.0" y="333.0" font-size="12.5" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 17:10</text>
+<rect x="660" y="305" width="210" height="46" fill="#ffffff" stroke="#3e4c59"/>
+<text x="765.0" y="333.0" font-size="12.5" text-anchor="middle" fill="#1d4e89" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">徒 17:14</text>
+<text x="30.0" y="373.0" font-size="11" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">依使徒行傳16-17章和 ISBE 1915 整理；經文出處用中文簡稱（Acts 16-17）。</text>
+<text x="30.0" y="389.0" font-size="10.5" text-anchor="start" fill="#3e4c59" font-weight="normal" font-family="Noto Sans TC, Helvetica, Arial, sans-serif">From Acts 16-17 and ISBE 1915; verse references in the Chinese short form (Acts 16-17).</text>
+</svg>
